@@ -1,13 +1,19 @@
 {
   "version": 1,
-  "exported_at": "2026-12-04T02:11:16+00:00",
+  "exported_at": "2026-12-11T01:59:22+00:00",
   "notice": "公开版不包含杂志文件或完整文章；文章入口跳转至 The Economist 官方网站。",
   "stats": {
-    "issues": 15,
-    "articles": 1127,
-    "vocab": 750
+    "issues": 16,
+    "articles": 1201,
+    "vocab": 800
   },
   "issues": [
+    {
+      "issue": "2026-12-12",
+      "format": "PDF",
+      "article_count": 74,
+      "vocab_count": 50
+    },
     {
       "issue": "2026-12-05",
       "format": "PDF",
@@ -100,6 +106,672 @@
     }
   ],
   "articles": [
+    {
+      "id": "2026-12-12-020",
+      "issue": "2026-12-12",
+      "section": "United States",
+      "title": "With the race for 2028 wide open, Gavin Newsom prepares his case",
+      "dek": "The governor of California must convince his party that his record is a benefit, not a burden",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=With%20the%20race%20for%202028%20wide%20open%2C%20Gavin%20Newsom%20prepares%20his%20case"
+    },
+    {
+      "id": "2026-12-12-026",
+      "issue": "2026-12-12",
+      "section": "United States",
+      "title": "Why does Congress need to “protect” college sports?",
+      "dek": "America faces worthier challenges than finding new ways to exploit young athletes",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Why%20does%20Congress%20need%20to%20%E2%80%9Cprotect%E2%80%9D%20college%20sports%3F"
+    },
+    {
+      "id": "2026-12-12-022",
+      "issue": "2026-12-12",
+      "section": "United States",
+      "title": "The millionaires v Zohran Mamdani",
+      "dek": "New York’s mayor wants to test the limits of a tax-and-spend agenda",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20millionaires%20v%20Zohran%20Mamdani"
+    },
+    {
+      "id": "2026-12-12-024",
+      "issue": "2026-12-12",
+      "section": "United States",
+      "title": "Seeking limits on deportations",
+      "dek": "The Supreme Court considers the legality of methods to deter migrants",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Seeking%20limits%20on%20deportations"
+    },
+    {
+      "id": "2026-12-12-021",
+      "issue": "2026-12-12",
+      "section": "United States",
+      "title": "Hollywood wants a handout from Congress",
+      "dek": "Global film subsidies have become as popular as popcorn",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Hollywood%20wants%20a%20handout%20from%20Congress"
+    },
+    {
+      "id": "2026-12-12-025",
+      "issue": "2026-12-12",
+      "section": "United States",
+      "title": "Congressional Democrats want to shake up relations with Israel",
+      "dek": "The effects of shifting power in Jerusalem and Washington",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Congressional%20Democrats%20want%20to%20shake%20up%20relations%20with%20Israel"
+    },
+    {
+      "id": "2026-12-12-023",
+      "issue": "2026-12-12",
+      "section": "United States",
+      "title": "Americans, anxious about costs, are spending as if they aren’t",
+      "dek": "Consumers say living standards were better in the past. Their choices suggest something different",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Americans%2C%20anxious%20about%20costs%2C%20are%20spending%20as%20if%20they%20aren%E2%80%99t"
+    },
+    {
+      "id": "2026-12-12-001",
+      "issue": "2026-12-12",
+      "section": "The world this week",
+      "title": "Politics",
+      "dek": "",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Politics"
+    },
+    {
+      "id": "2026-12-12-003",
+      "issue": "2026-12-12",
+      "section": "The world this week",
+      "title": "Cartoon: Donald Trump’s ballroom",
+      "dek": "A lighter take on the news",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Cartoon%3A%20Donald%20Trump%E2%80%99s%20ballroom"
+    },
+    {
+      "id": "2026-12-12-002",
+      "issue": "2026-12-12",
+      "section": "The world this week",
+      "title": "Business",
+      "dek": "",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Business"
+    },
+    {
+      "id": "2026-12-12-027",
+      "issue": "2026-12-12",
+      "section": "The Americas",
+      "title": "Latin America’s new right-wing leaders are finding the going tough",
+      "dek": "Chile’s ultra-conservative president is off to an especially rocky start",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Latin%20America%E2%80%99s%20new%20right-wing%20leaders%20are%20finding%20the%20going%20tough"
+    },
+    {
+      "id": "2026-12-12-028",
+      "issue": "2026-12-12",
+      "section": "The Americas",
+      "title": "Can a deal with Donald Trump save Canada’s carmakers?",
+      "dek": "A big deadline looms",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Can%20a%20deal%20with%20Donald%20Trump%20save%20Canada%E2%80%99s%20carmakers%3F"
+    },
+    {
+      "id": "2026-12-12-029",
+      "issue": "2026-12-12",
+      "section": "The Americas",
+      "title": "Brazil promises new cuts. Investors want a lot more",
+      "dek": "Members of congress will resist reforms that threaten their spending power",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Brazil%20promises%20new%20cuts.%20Investors%20want%20a%20lot%20more"
+    },
+    {
+      "id": "2026-12-12-065",
+      "issue": "2026-12-12",
+      "section": "Science & technology",
+      "title": "People prefer films that mirror their personalities",
+      "dek": "Romcom fans come out well",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=People%20prefer%20films%20that%20mirror%20their%20personalities"
+    },
+    {
+      "id": "2026-12-12-066",
+      "issue": "2026-12-12",
+      "section": "Science & technology",
+      "title": "Can ultra-processed foods be healthy?",
+      "dek": "A new definition from the American government clarifies how",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Can%20ultra-processed%20foods%20be%20healthy%3F"
+    },
+    {
+      "id": "2026-12-12-064",
+      "issue": "2026-12-12",
+      "section": "Science & technology",
+      "title": "AI has weakened the cryptography underpinning the digital economy",
+      "dek": "The race to find provably secure alternatives has intensified",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=AI%20has%20weakened%20the%20cryptography%20underpinning%20the%20digital%20economy"
+    },
+    {
+      "id": "2026-12-12-074",
+      "issue": "2026-12-12",
+      "section": "Obituary",
+      "title": "Michael Caine rose from poor boy to star",
+      "dek": "Onr of the world’s best-loved actors died on December 1st, aged 93",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Michael%20Caine%20rose%20from%20poor%20boy%20to%20star"
+    },
+    {
+      "id": "2026-12-12-034",
+      "issue": "2026-12-12",
+      "section": "Middle East & Africa",
+      "title": "The bus barons who rule the streets of Lagos",
+      "dek": "The union that runs the city’s buses has outsize political influence",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20bus%20barons%20who%20rule%20the%20streets%20of%20Lagos"
+    },
+    {
+      "id": "2026-12-12-032",
+      "issue": "2026-12-12",
+      "section": "Middle East & Africa",
+      "title": "Is Qatar’s soft power going soft?",
+      "dek": "The Gulf’s busiest mediator finds itself short of cash, results and friends in Washington",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Is%20Qatar%E2%80%99s%20soft%20power%20going%20soft%3F"
+    },
+    {
+      "id": "2026-12-12-033",
+      "issue": "2026-12-12",
+      "section": "Middle East & Africa",
+      "title": "How rural land markets challenge the power of chiefs",
+      "dek": "Africa’s patchwork land law is under pressure",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=How%20rural%20land%20markets%20challenge%20the%20power%20of%20chiefs"
+    },
+    {
+      "id": "2026-12-12-031",
+      "issue": "2026-12-12",
+      "section": "Middle East & Africa",
+      "title": "Hizbullah is refusing to give up its arms",
+      "dek": "Protests by its supporters are rocking Beirut",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Hizbullah%20is%20refusing%20to%20give%20up%20its%20arms"
+    },
+    {
+      "id": "2026-12-12-030",
+      "issue": "2026-12-12",
+      "section": "Middle East & Africa",
+      "title": "Gadi Eisenkot has a bulging intray",
+      "dek": "The incoming prime minister has a different tone. How will he govern?",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Gadi%20Eisenkot%20has%20a%20bulging%20intray"
+    },
+    {
+      "id": "2026-12-12-009",
+      "issue": "2026-12-12",
+      "section": "Letters",
+      "title": "Should the European Union’s cohesion policy be phased out?",
+      "dek": "Also this week, low fertility and eldercare, humanoid robots, young people having less sex",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Should%20the%20European%20Union%E2%80%99s%20cohesion%20policy%20be%20phased%20out%3F"
+    },
+    {
+      "id": "2026-12-12-006",
+      "issue": "2026-12-12",
+      "section": "Leaders",
+      "title": "What to do about the increasing risk of war in space",
+      "dek": "The laws of war apply in orbit, too",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=What%20to%20do%20about%20the%20increasing%20risk%20of%20war%20in%20space"
+    },
+    {
+      "id": "2026-12-12-005",
+      "issue": "2026-12-12",
+      "section": "Leaders",
+      "title": "How to stave off a cryptographic crisis",
+      "dek": "The world must prepare to replace its encryption methods again and again",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=How%20to%20stave%20off%20a%20cryptographic%20crisis"
+    },
+    {
+      "id": "2026-12-12-004",
+      "issue": "2026-12-12",
+      "section": "Leaders",
+      "title": "How Putin’s war is wrecking Russia",
+      "dek": "In trying to destroy Ukraine, Russia’s despot has gravely wounded his own country",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=How%20Putin%E2%80%99s%20war%20is%20wrecking%20Russia"
+    },
+    {
+      "id": "2026-12-12-007",
+      "issue": "2026-12-12",
+      "section": "Leaders",
+      "title": "A surprising, welcome shift in China’s justice system",
+      "dek": "Courts are getting fairer, so long as they don’t threaten the party",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=A%20surprising%2C%20welcome%20shift%20in%20China%E2%80%99s%20justice%20system"
+    },
+    {
+      "id": "2026-12-12-008",
+      "issue": "2026-12-12",
+      "section": "Leaders",
+      "title": "A modest proposal for an immodest president",
+      "dek": "How to raise loads of money to beautify America",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=A%20modest%20proposal%20for%20an%20immodest%20president"
+    },
+    {
+      "id": "2026-12-12-048",
+      "issue": "2026-12-12",
+      "section": "International",
+      "title": "Space: The final frontier of war",
+      "dek": "Countries are taking up arms in space",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war"
+    },
+    {
+      "id": "2026-12-12-049",
+      "issue": "2026-12-12",
+      "section": "International",
+      "title": "Gulf allies are angry with Donald Trump and Democrats alike",
+      "dek": "They are furious with America, but also fear abandonment",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Gulf%20allies%20are%20angry%20with%20Donald%20Trump%20and%20Democrats%20alike"
+    },
+    {
+      "id": "2026-12-12-061",
+      "issue": "2026-12-12",
+      "section": "Finance & economics",
+      "title": "War or no war, Abu Dhabi wants to be the capital of capital",
+      "dek": "Its annual financial shindig was a show of ambition",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=War%20or%20no%20war%2C%20Abu%20Dhabi%20wants%20to%20be%20the%20capital%20of%20capital"
+    },
+    {
+      "id": "2026-12-12-059",
+      "issue": "2026-12-12",
+      "section": "Finance & economics",
+      "title": "The stock market has become impossible to value",
+      "dek": "Soaring earnings are confounding the usual gauges",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20stock%20market%20has%20become%20impossible%20to%20value"
+    },
+    {
+      "id": "2026-12-12-060",
+      "issue": "2026-12-12",
+      "section": "Finance & economics",
+      "title": "Stock markets are tuning out Trump on tariffs",
+      "dek": "But oil traders still watch the White House",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Stock%20markets%20are%20tuning%20out%20Trump%20on%20tariffs"
+    },
+    {
+      "id": "2026-12-12-062",
+      "issue": "2026-12-12",
+      "section": "Finance & economics",
+      "title": "Is Bitcoin dead, for real this time?",
+      "dek": "A cryptography breakthrough would be the final nail in the coffin",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Is%20Bitcoin%20dead%2C%20for%20real%20this%20time%3F"
+    },
+    {
+      "id": "2026-12-12-058",
+      "issue": "2026-12-12",
+      "section": "Finance & economics",
+      "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+      "dek": "China may not be the only risky source of strategic metals",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Do%20blacklisted%20Russian%20firms%20still%20channel%20a%20vital%20alloy%20to%20America%3F"
+    },
+    {
+      "id": "2026-12-12-063",
+      "issue": "2026-12-12",
+      "section": "Finance & economics",
+      "title": "A research-fraud scandal rattles economics",
+      "dek": "It suggests economists are too often blinded by their love of natural experiments",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=A%20research-fraud%20scandal%20rattles%20economics"
+    },
+    {
+      "id": "2026-12-12-036",
+      "issue": "2026-12-12",
+      "section": "Europe",
+      "title": "Why a President Marine Le Pen could cripple the EU",
+      "dek": "The leader of France’s populist right thinks Europe is a tool of Germany",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Why%20a%20President%20Marine%20Le%20Pen%20could%20cripple%20the%20EU"
+    },
+    {
+      "id": "2026-12-12-038",
+      "issue": "2026-12-12",
+      "section": "Europe",
+      "title": "To escape wartime angst, Ukrainians go mushroom-picking",
+      "dek": "The calm of the woods offers respite from the blitz, for a while",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=To%20escape%20wartime%20angst%2C%20Ukrainians%20go%20mushroom-picking"
+    },
+    {
+      "id": "2026-12-12-037",
+      "issue": "2026-12-12",
+      "section": "Europe",
+      "title": "The Irish are turning against immigration",
+      "dek": "Blame a surge of asylum-seekers arriving via Britain",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20Irish%20are%20turning%20against%20immigration"
+    },
+    {
+      "id": "2026-12-12-035",
+      "issue": "2026-12-12",
+      "section": "Europe",
+      "title": "The AfD is turning German politics upside-down",
+      "dek": "Its capture of power in Saxony-Anhalt marks a turning point in the country’s history",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20AfD%20is%20turning%20German%20politics%20upside-down"
+    },
+    {
+      "id": "2026-12-12-040",
+      "issue": "2026-12-12",
+      "section": "Europe",
+      "title": "How to win friends and influence policymakers in Brussels",
+      "dek": "The rise and rise of the influence-peddler",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=How%20to%20win%20friends%20and%20influence%20policymakers%20in%20Brussels"
+    },
+    {
+      "id": "2026-12-12-039",
+      "issue": "2026-12-12",
+      "section": "Europe",
+      "title": "A haven for dissenting Russians is turning against them",
+      "dek": "Nationalists in Latvia are revoking visas for exiled journalists and others",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=A%20haven%20for%20dissenting%20Russians%20is%20turning%20against%20them"
+    },
+    {
+      "id": "2026-12-12-073",
+      "issue": "2026-12-12",
+      "section": "Economic & financial indicators",
+      "title": "Economic data, commodities and markets",
+      "dek": "",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Economic%20data%2C%20commodities%20and%20markets"
+    },
+    {
+      "id": "2026-12-12-070",
+      "issue": "2026-12-12",
+      "section": "Culture",
+      "title": "Why J.R.R. Tolkien never goes out of date",
+      "dek": "So long as power corrupts, evil rings will seem relevant",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Why%20J.R.R.%20Tolkien%20never%20goes%20out%20of%20date"
+    },
+    {
+      "id": "2026-12-12-067",
+      "issue": "2026-12-12",
+      "section": "Culture",
+      "title": "Where can you find the world’s most underrated museum?",
+      "dek": "One of the largest collections of Van Goghs is tucked in a forest. It’s worth the trek",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Where%20can%20you%20find%20the%20world%E2%80%99s%20most%20underrated%20museum%3F"
+    },
+    {
+      "id": "2026-12-12-068",
+      "issue": "2026-12-12",
+      "section": "Culture",
+      "title": "The price of Princess Diana’s revenge",
+      "dek": "One of the most famous dresses in history has broken an auction record",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20price%20of%20Princess%20Diana%E2%80%99s%20revenge"
+    },
+    {
+      "id": "2026-12-12-072",
+      "issue": "2026-12-12",
+      "section": "Culture",
+      "title": "The best films of 2026, as picked by The Economist",
+      "dek": "Sheep and soldiers, chefs and CIA agents starred in the best movies of the year",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20best%20films%20of%202026%2C%20as%20picked%20by%20The%20Economist"
+    },
+    {
+      "id": "2026-12-12-069",
+      "issue": "2026-12-12",
+      "section": "Culture",
+      "title": "Letterboxd has transformed how people watch movies",
+      "dek": "Now the review-sharing app has a new owner in the New York Times",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Letterboxd%20has%20transformed%20how%20people%20watch%20movies"
+    },
+    {
+      "id": "2026-12-12-071",
+      "issue": "2026-12-12",
+      "section": "Culture",
+      "title": "Does the world really need another “Pride and Prejudice”?",
+      "dek": "Actually, yes. It does",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Does%20the%20world%20really%20need%20another%20%E2%80%9CPride%20and%20Prejudice%E2%80%9D%3F"
+    },
+    {
+      "id": "2026-12-12-016",
+      "issue": "2026-12-12",
+      "section": "China",
+      "title": "Reforms are making China’s courts more just. AI is helping, too",
+      "dek": "But the legal system offers little protection to those who cross the Communist Party",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Reforms%20are%20making%20China%E2%80%99s%20courts%20more%20just.%20AI%20is%20helping%2C%20too"
+    },
+    {
+      "id": "2026-12-12-018",
+      "issue": "2026-12-12",
+      "section": "China",
+      "title": "Chinese officials are taking a swing at golf",
+      "dek": "The sport may be too bourgeois for the Communist Party",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Chinese%20officials%20are%20taking%20a%20swing%20at%20golf"
+    },
+    {
+      "id": "2026-12-12-017",
+      "issue": "2026-12-12",
+      "section": "China",
+      "title": "China shelters its universities and their staff from outsiders",
+      "dek": "The costs of a paranoid policy are becoming more apparent",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=China%20shelters%20its%20universities%20and%20their%20staff%20from%20outsiders"
+    },
+    {
+      "id": "2026-12-12-019",
+      "issue": "2026-12-12",
+      "section": "China",
+      "title": "China is opening up to the world, 30 days at a time",
+      "dek": "Visa-free travel is boosting tourism and, China hopes, its image",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=China%20is%20opening%20up%20to%20the%20world%2C%2030%20days%20at%20a%20time"
+    },
+    {
+      "id": "2026-12-12-010",
+      "issue": "2026-12-12",
+      "section": "By Invitation",
+      "title": "India is building the electronics stack from the ground up",
+      "dek": "It won’t be slowed by other countries’ attempts to put obstacles in its way, writes Ashwini Vaishnaw, the country’s IT minister",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=India%20is%20building%20the%20electronics%20stack%20from%20the%20ground%20up"
+    },
+    {
+      "id": "2026-12-12-053",
+      "issue": "2026-12-12",
+      "section": "Business",
+      "title": "The danger of giving your boss feedback",
+      "dek": "Lots of managers claim to welcome constructive criticism. Until they get it",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20danger%20of%20giving%20your%20boss%20feedback"
+    },
+    {
+      "id": "2026-12-12-054",
+      "issue": "2026-12-12",
+      "section": "Business",
+      "title": "The boss of Germany’s warship champion has big ambitions",
+      "dek": "Oliver Burkhard wants Europe’s shipyards to scale up—and consolidate",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20boss%20of%20Germany%E2%80%99s%20warship%20champion%20has%20big%20ambitions"
+    },
+    {
+      "id": "2026-12-12-052",
+      "issue": "2026-12-12",
+      "section": "Business",
+      "title": "Should America steal technology from foreign firms?",
+      "dek": "Its spooks are gathering intelligence to help its businesses compete with China",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Should%20America%20steal%20technology%20from%20foreign%20firms%3F"
+    },
+    {
+      "id": "2026-12-12-050",
+      "issue": "2026-12-12",
+      "section": "Business",
+      "title": "China’s oil giants are winning big from the Gulf crisis",
+      "dek": "But it could cause them lasting trouble",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=China%E2%80%99s%20oil%20giants%20are%20winning%20big%20from%20the%20Gulf%20crisis"
+    },
+    {
+      "id": "2026-12-12-051",
+      "issue": "2026-12-12",
+      "section": "Business",
+      "title": "China may have found a new way to steal American AI",
+      "dek": "Providers of training data are under fire for their work with Chinese customers",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=China%20may%20have%20found%20a%20new%20way%20to%20steal%20American%20AI"
+    },
+    {
+      "id": "2026-12-12-055",
+      "issue": "2026-12-12",
+      "section": "Business",
+      "title": "Can a rudderless Substack thrive in the AI era?",
+      "dek": "New creators are struggling to break through",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Can%20a%20rudderless%20Substack%20thrive%20in%20the%20AI%20era%3F"
+    },
+    {
+      "id": "2026-12-12-056",
+      "issue": "2026-12-12",
+      "section": "Business",
+      "title": "America’s packaging giant is back in its box",
+      "dek": "International Paper’s decision to focus on its home market is a sensible one",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=America%E2%80%99s%20packaging%20giant%20is%20back%20in%20its%20box"
+    },
+    {
+      "id": "2026-12-12-057",
+      "issue": "2026-12-12",
+      "section": "Business",
+      "title": "America needs more Buffett, less bitcoin",
+      "dek": "The case for financial paternalism",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=America%20needs%20more%20Buffett%2C%20less%20bitcoin"
+    },
+    {
+      "id": "2026-12-12-047",
+      "issue": "2026-12-12",
+      "section": "Britain",
+      "title": "Zoë Bread and the future of politics",
+      "dek": "Hero, villain and the way things are going",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Zo%C3%AB%20Bread%20and%20the%20future%20of%20politics"
+    },
+    {
+      "id": "2026-12-12-043",
+      "issue": "2026-12-12",
+      "section": "Britain",
+      "title": "Westminster is falling down",
+      "dek": "As MPs debate, endlessly, how to prop it up",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Westminster%20is%20falling%20down"
+    },
+    {
+      "id": "2026-12-12-044",
+      "issue": "2026-12-12",
+      "section": "Britain",
+      "title": "The long-awaited Fury-Joshua showdown closes a golden chapter",
+      "dek": "Britain’s star heavyweight boxers slug it out",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20long-awaited%20Fury-Joshua%20showdown%20closes%20a%20golden%20chapter"
+    },
+    {
+      "id": "2026-12-12-045",
+      "issue": "2026-12-12",
+      "section": "Britain",
+      "title": "Low-paid migrants are the latest liability on Britain’s balance-sheet",
+      "dek": "They save money in the short term, but are costly in the long run",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Low-paid%20migrants%20are%20the%20latest%20liability%20on%20Britain%E2%80%99s%20balance-sheet"
+    },
+    {
+      "id": "2026-12-12-046",
+      "issue": "2026-12-12",
+      "section": "Britain",
+      "title": "British politicians are still in a mess over transgender matters",
+      "dek": "Labour’s Conversion Practices Bill may do more harm than good",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=British%20politicians%20are%20still%20in%20a%20mess%20over%20transgender%20matters"
+    },
+    {
+      "id": "2026-12-12-042",
+      "issue": "2026-12-12",
+      "section": "Britain",
+      "title": "British business is divided on whether to rejoin the EU",
+      "dek": "A lack of consensus among companies is a major obstacle",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=British%20business%20is%20divided%20on%20whether%20to%20rejoin%20the%20EU"
+    },
+    {
+      "id": "2026-12-12-041",
+      "issue": "2026-12-12",
+      "section": "Britain",
+      "title": "British AI has benefited from Brexit",
+      "dek": "But that alone is not enough",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=British%20AI%20has%20benefited%20from%20Brexit"
+    },
+    {
+      "id": "2026-12-12-011",
+      "issue": "2026-12-12",
+      "section": "Briefing",
+      "title": "Russia is responding to a souring economy with greater repression",
+      "dek": "Maintaining the war machine is hurting civilian businesses",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Russia%20is%20responding%20to%20a%20souring%20economy%20with%20greater%20repression"
+    },
+    {
+      "id": "2026-12-12-014",
+      "issue": "2026-12-12",
+      "section": "Asia",
+      "title": "Why Karachi, one of the world’s least liveable cities, keeps growing",
+      "dek": "Despite abysmal governance, Pakistan’s teeming megacity absorbs young masses",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=Why%20Karachi%2C%20one%20of%20the%20world%E2%80%99s%20least%20liveable%20cities%2C%20keeps%20growing"
+    },
+    {
+      "id": "2026-12-12-013",
+      "issue": "2026-12-12",
+      "section": "Asia",
+      "title": "The Nvidia scandal might be good for South-East Asia",
+      "dek": "Manic data-centre construction was overwhelming regulators",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=The%20Nvidia%20scandal%20might%20be%20good%20for%20South-East%20Asia"
+    },
+    {
+      "id": "2026-12-12-012",
+      "issue": "2026-12-12",
+      "section": "Asia",
+      "title": "K-Pop diplomacy: Japan and South Korea are becoming friends",
+      "dek": "Menacing neighbours, an unreliable ally, and generational change explain the new warmth",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=K-Pop%20diplomacy%3A%20Japan%20and%20South%20Korea%20are%20becoming%20friends"
+    },
+    {
+      "id": "2026-12-12-015",
+      "issue": "2026-12-12",
+      "section": "Asia",
+      "title": "India’s lawmakers have just made things worse",
+      "dek": "An overhaul of parliament will weaken the country’s democracy",
+      "date": "2026-12-10",
+      "official_url": "https://www.economist.com/search?q=India%E2%80%99s%20lawmakers%20have%20just%20made%20things%20worse"
+    },
     {
       "id": "2026-12-05-027",
       "issue": "2026-12-05",
@@ -10245,6 +10917,2256 @@
     }
   ],
   "vocab": [
+    {
+      "term": "walk back",
+      "pronunciation": "",
+      "meaning_en": "to withdraw, qualify or soften a public statement or commitment",
+      "meaning_zh": "收回或缓和先前的说法；改口",
+      "sentence": "After he developed a habit of walking back threats of new levies, stock traders began to price in the inevitability that “Trump Always Chickens Out”.",
+      "sentence_zh": "他习惯放话要加征新税，随后又改口。股票交易员于是开始把“特朗普总是临阵退缩”当成定局，计入股价。",
+      "alternatives": [
+        "row back on",
+        "back away from"
+      ],
+      "writing_examples": [
+        {
+          "en": "The minister walked back her pledge to freeze rail fares after the budget meeting.",
+          "zh": "预算会议后，部长收回了冻结火车票价的承诺。"
+        },
+        {
+          "en": "The company initially blamed a supplier for the outage, then walked back the claim.",
+          "zh": "公司最初把服务中断归咎于一家供应商，后来收回了这一说法。"
+        }
+      ],
+      "mini_note": "常见 walk back a promise、walk back a claim。报道里常指公开表态后改口或降低承诺力度。宾语是代词时用 walk it back。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 247",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Stock markets are tuning out Trump on tariffs",
+      "official_url": "https://www.economist.com/search?q=Stock%20markets%20are%20tuning%20out%20Trump%20on%20tariffs",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 247",
+          "article_title": "Stock markets are tuning out Trump on tariffs",
+          "official_url": "https://www.economist.com/search?q=Stock%20markets%20are%20tuning%20out%20Trump%20on%20tariffs"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "thick and fast",
+      "pronunciation": "",
+      "meaning_en": "arriving or happening rapidly and in large numbers",
+      "meaning_zh": "又多又快地接连而来；纷至沓来",
+      "sentence": "The news came thick and fast.",
+      "sentence_zh": "消息一条接一条地传来。",
+      "alternatives": [
+        "in quick succession",
+        "at a rapid rate"
+      ],
+      "writing_examples": [
+        {
+          "en": "Applications came thick and fast as soon as the scholarship was announced.",
+          "zh": "奖学金一公布，申请就接二连三地涌来。"
+        },
+        {
+          "en": "The questions were coming thick and fast, and the speaker had time to answer only a few.",
+          "zh": "问题一个接一个地抛过来，主讲人只来得及回答其中几个。"
+        }
+      ],
+      "mini_note": "常跟在 come、arrive 或 pour in 后，主语常是 news、calls、messages 或 applications。表达同时包含数量多、间隔短。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 261",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "AI has weakened the cryptography underpinning the digital economy",
+      "official_url": "https://www.economist.com/search?q=AI%20has%20weakened%20the%20cryptography%20underpinning%20the%20digital%20economy",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 261",
+          "article_title": "AI has weakened the cryptography underpinning the digital economy",
+          "official_url": "https://www.economist.com/search?q=AI%20has%20weakened%20the%20cryptography%20underpinning%20the%20digital%20economy"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "the stuff of science fiction",
+      "pronunciation": "",
+      "meaning_en": "something so futuristic or improbable that it seems to belong in science fiction",
+      "meaning_zh": "科幻小说里才有的事；看似只会出现在科幻作品中的事物",
+      "sentence": "The possibility of war in space is no longer the stuff of science fiction.",
+      "sentence_zh": "太空战争的可能性，已经不只是科幻故事里的情节了。",
+      "alternatives": [
+        "something out of science fiction",
+        "the kind of thing once imagined only in sci-fi"
+      ],
+      "writing_examples": [
+        {
+          "en": "A watch that translates a conversation in real time once seemed like the stuff of science fiction.",
+          "zh": "以前，能实时翻译对话的手表听起来像是科幻作品里才有的东西。"
+        },
+        {
+          "en": "Growing a replacement organ from a patient’s own cells sounded like the stuff of science fiction to her grandparents.",
+          "zh": "用病人自己的细胞培育移植器官，在她祖父母听来还是科幻小说里的事。"
+        }
+      ],
+      "mini_note": "常见 once the stuff of science fiction 和 no longer the stuff of science fiction，适合说明一个过去难以想象的事物如何变得现实。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 191",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Space: The final frontier of war",
+      "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 191",
+          "article_title": "Space: The final frontier of war",
+          "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "the real deal",
+      "pronunciation": "",
+      "meaning_en": "a genuinely good, capable or authentic person or thing that lives up to expectations",
+      "meaning_zh": "货真价实的东西；真正有实力的人或事物",
+      "sentence": "For all its talk of fakes, this film is the real deal.",
+      "sentence_zh": "这部电影讲了不少赝品的事，自身却确实是一部好片。",
+      "alternatives": [
+        "the genuine article",
+        "the real thing"
+      ],
+      "writing_examples": [
+        {
+          "en": "I was sceptical about the new goalkeeper, but after three games I can see she’s the real deal.",
+          "zh": "起初我对新门将还有些怀疑，看过三场比赛后，才发现她确实有实力。"
+        },
+        {
+          "en": "The bakery’s sourdough is the real deal. They’ve kept the same starter alive for years.",
+          "zh": "这家面包店的酸面包货真价实。他们用的面种已经养了好几年。"
+        }
+      ],
+      "mini_note": "口语常用 X is the real deal 作肯定评价，既能认证真伪，也能说某人实力或某件事品质确实过硬。这里的 deal 不指一笔交易。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 293",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "The best films of 2026, as picked by The Economist",
+      "official_url": "https://www.economist.com/search?q=The%20best%20films%20of%202026%2C%20as%20picked%20by%20The%20Economist",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 293",
+          "article_title": "The best films of 2026, as picked by The Economist",
+          "official_url": "https://www.economist.com/search?q=The%20best%20films%20of%202026%2C%20as%20picked%20by%20The%20Economist"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "take to the stage",
+      "pronunciation": "",
+      "meaning_en": "to go onto a stage to perform or address an audience",
+      "meaning_zh": "登上舞台；上台表演或发言",
+      "sentence": "The co-hosts of “Animales Políticos”, a current-affairs podcast, are met with loud cheers as they take to the stage.",
+      "sentence_zh": "时事播客《政治动物》的联合主持人走上舞台时，观众发出了热烈的欢呼。",
+      "alternatives": [
+        "go on stage",
+        "step onto the stage"
+      ],
+      "writing_examples": [
+        {
+          "en": "The choir took to the stage just as the lights went down.",
+          "zh": "灯光刚暗下来，合唱团就走上了舞台。"
+        },
+        {
+          "en": "After a short introduction, the architect took to the stage to present her design for the new library.",
+          "zh": "简短介绍之后，建筑师上台讲解她为新图书馆做的设计。"
+        }
+      ],
+      "mini_note": "take to the stage 是新闻和活动报道中的常见表达。主语可以是表演者、主持人或演讲者。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 112",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "Latin America’s new right-wing leaders are finding the going tough",
+      "official_url": "https://www.economist.com/search?q=Latin%20America%E2%80%99s%20new%20right-wing%20leaders%20are%20finding%20the%20going%20tough",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 112",
+          "article_title": "Latin America’s new right-wing leaders are finding the going tough",
+          "official_url": "https://www.economist.com/search?q=Latin%20America%E2%80%99s%20new%20right-wing%20leaders%20are%20finding%20the%20going%20tough"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "take shape",
+      "pronunciation": "",
+      "meaning_en": "to develop until its form, structure or direction becomes clear",
+      "meaning_zh": "逐渐成形；逐渐有了眉目",
+      "sentence": "As the electronics ecosystem took shape, we turned to semiconductors.",
+      "sentence_zh": "随着电子产业生态逐步成形，我们把注意力转向了半导体。",
+      "alternatives": [
+        "begin to come together",
+        "take form"
+      ],
+      "writing_examples": [
+        {
+          "en": "The renovation plan began to take shape once we agreed on a budget.",
+          "zh": "商定预算后，翻修方案才渐渐有了眉目。"
+        },
+        {
+          "en": "A new community took shape around the train station as more families moved in.",
+          "zh": "随着更多家庭搬来，火车站周边渐渐形成了一个新社区。"
+        }
+      ],
+      "mini_note": "plans、ideas、projects、systems 都能作 take shape 的主语。它强调从模糊到清晰的过程，常和 begin to 或 gradually 连用。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 42",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "India is building the electronics stack from the ground up",
+      "official_url": "https://www.economist.com/search?q=India%20is%20building%20the%20electronics%20stack%20from%20the%20ground%20up",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 42",
+          "article_title": "India is building the electronics stack from the ground up",
+          "official_url": "https://www.economist.com/search?q=India%20is%20building%20the%20electronics%20stack%20from%20the%20ground%20up"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "take it on the chin",
+      "pronunciation": "",
+      "meaning_en": "to suffer or accept a setback, criticism or loss, often without complaining",
+      "meaning_zh": "挨了打击；硬扛损失或批评",
+      "sentence": "Come to think of it, America’s universities themselves have been taking it on the chin lately.",
+      "sentence_zh": "仔细想来，美国的大学本身最近也连连受到冲击。",
+      "alternatives": [
+        "bear the brunt",
+        "accept the blow"
+      ],
+      "writing_examples": [
+        {
+          "en": "When material costs rose, the builders took it on the chin rather than charging customers more.",
+          "zh": "原材料涨价后，建筑商自己扛下了增加的成本，没有向客户多收费。"
+        },
+        {
+          "en": "The coach took it on the chin after the defeat and told reporters he’d picked the wrong line-up.",
+          "zh": "比赛失利后，教练坦然接受批评，告诉记者是自己排错了阵容。"
+        }
+      ],
+      "mini_note": "非正式拳击比喻。主语往往承受外部打击，语境可以强调受损，也可以突出咬牙接受。常见 have to take it on the chin。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 107",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Why does Congress need to “protect” college sports?",
+      "official_url": "https://www.economist.com/search?q=Why%20does%20Congress%20need%20to%20%E2%80%9Cprotect%E2%80%9D%20college%20sports%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 107",
+          "article_title": "Why does Congress need to “protect” college sports?",
+          "official_url": "https://www.economist.com/search?q=Why%20does%20Congress%20need%20to%20%E2%80%9Cprotect%E2%80%9D%20college%20sports%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "skew",
+      "pronunciation": "",
+      "meaning_en": "to show a noticeable bias towards a particular group or direction, or to make something less representative",
+      "meaning_zh": "偏向某一群体；使分布或结果失去代表性",
+      "sentence": "The sample skewed young and female, he warns.",
+      "sentence_zh": "他提醒说，样本中年轻人和女性占比偏高。",
+      "alternatives": [
+        "lean towards",
+        "be weighted towards"
+      ],
+      "writing_examples": [
+        {
+          "en": "Our online survey skewed young because most replies came from university students.",
+          "zh": "我们的线上调查样本偏年轻，因为回复者大多是大学生。"
+        },
+        {
+          "en": "A single unusually expensive contract skewed the average for that month.",
+          "zh": "一份价格异常高的合同拉偏了当月的平均值。"
+        }
+      ],
+      "mini_note": "用于描述样本时可直接接形容词，如 skew young，也可用 skew towards加名词。skew the results 是及物用法，指某个因素让结果产生偏差。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 271",
+      "category": "usage",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "People prefer films that mirror their personalities",
+      "official_url": "https://www.economist.com/search?q=People%20prefer%20films%20that%20mirror%20their%20personalities",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 271",
+          "article_title": "People prefer films that mirror their personalities",
+          "official_url": "https://www.economist.com/search?q=People%20prefer%20films%20that%20mirror%20their%20personalities"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "side with",
+      "pronunciation": "",
+      "meaning_en": "to support one person or group in a disagreement or contest",
+      "meaning_zh": "支持……的一方；站在……一边",
+      "sentence": "The court’s Republican-appointed majority may side with the government on narrow, jurisdictional grounds, avoiding a substantive ruling on the policy.",
+      "sentence_zh": "法院中由共和党任命、占多数的法官，可能仅以狭义的管辖权理由支持政府一方，从而避开对这项政策作实质性裁决。",
+      "alternatives": [
+        "take the side of",
+        "back"
+      ],
+      "writing_examples": [
+        {
+          "en": "The mediator refused to side with either neighbour before hearing the whole story.",
+          "zh": "调解员坚持先听完整来龙去脉，再决定是否支持哪位邻居的说法。"
+        },
+        {
+          "en": "Most of the staff sided with the trainees when the new rota was announced.",
+          "zh": "新排班表公布后，大多数员工站在实习生一边。"
+        }
+      ],
+      "mini_note": "side with 后接所支持的人、机构或群体。the court sided with the tenant 表示法院在争议中支持租客一方。take sides 强调选边，未指明哪一方。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 103",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Seeking limits on deportations",
+      "official_url": "https://www.economist.com/search?q=Seeking%20limits%20on%20deportations",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 103",
+          "article_title": "Seeking limits on deportations",
+          "official_url": "https://www.economist.com/search?q=Seeking%20limits%20on%20deportations"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "shoulder to shoulder",
+      "pronunciation": "",
+      "meaning_en": "side by side, physically or in close cooperation for a common purpose",
+      "meaning_zh": "肩并肩；并肩合作",
+      "sentence": "“We should work together shoulder-to-shoulder,” says a former Japanese defence minister.",
+      "sentence_zh": "日本一名前防卫大臣说：「我们应该并肩合作。」",
+      "alternatives": [
+        "side by side",
+        "in close cooperation"
+      ],
+      "writing_examples": [
+        {
+          "en": "Passengers stood shoulder to shoulder on the narrow platform.",
+          "zh": "乘客们肩挨肩地站在狭窄的站台上。"
+        },
+        {
+          "en": "Teachers and parents worked shoulder to shoulder to reopen the school library.",
+          "zh": "老师和家长齐心协力，让学校图书馆重新开放。"
+        }
+      ],
+      "mini_note": "stand shoulder to shoulder 可指人挨着站，work shoulder to shoulder 常指齐心协作。放在名词前作修饰则常加连字符。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 58",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "K-Pop diplomacy: Japan and South Korea are becoming friends",
+      "official_url": "https://www.economist.com/search?q=K-Pop%20diplomacy%3A%20Japan%20and%20South%20Korea%20are%20becoming%20friends",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 58",
+          "article_title": "K-Pop diplomacy: Japan and South Korea are becoming friends",
+          "official_url": "https://www.economist.com/search?q=K-Pop%20diplomacy%3A%20Japan%20and%20South%20Korea%20are%20becoming%20friends"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "secure the backing of",
+      "pronunciation": "",
+      "meaning_en": "to succeed in obtaining the support of a person, group or organisation",
+      "meaning_zh": "争取到……的支持；获得……的支持",
+      "sentence": "Coming up to the deadline for forming a government, Mr Eisenkot managed to secure the backing of an ultra-Orthodox party.",
+      "sentence_zh": "组阁期限临近时，艾森科特终于争取到了一个极端正统派政党的支持。",
+      "alternatives": [
+        "win the support of",
+        "gain the endorsement of"
+      ],
+      "writing_examples": [
+        {
+          "en": "The school secured the backing of local businesses before applying for a grant.",
+          "zh": "学校在申请补助前先争取到了当地企业的支持。"
+        },
+        {
+          "en": "We secured the backing of two department heads by showing them where the new system would save staff time.",
+          "zh": "我们向两位部门负责人说明新系统能在哪些环节节省员工时间，争取到了他们的支持。"
+        }
+      ],
+      "mini_note": "secure 带有经过努力终于拿到的意思。常用于争取选票、投资或内部批准，of 后交代支持者是谁。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 7",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "Politics",
+      "official_url": "https://www.economist.com/search?q=Politics",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 7",
+          "article_title": "Politics",
+          "official_url": "https://www.economist.com/search?q=Politics"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "raise eyebrows",
+      "pronunciation": "",
+      "meaning_en": "to make people react with surprise, doubt or mild disapproval",
+      "meaning_zh": "引人侧目；让人惊讶或质疑",
+      "sentence": "Her enthusiasm raised eyebrows—and Van Gogh’s prices.",
+      "sentence_zh": "她对梵高画作的热情令人侧目，也推高了画作的价格。",
+      "alternatives": [
+        "prompt surprise",
+        "cause people to question something"
+      ],
+      "writing_examples": [
+        {
+          "en": "The director’s decision to hire his nephew raised eyebrows in the office.",
+          "zh": "主管决定聘用自己的侄子，让办公室里不少人颇有疑虑。"
+        },
+        {
+          "en": "Serving breakfast until midnight raised a few eyebrows, but the diner soon had a queue.",
+          "zh": "这家餐馆把早餐供应到午夜，一开始让人觉得奇怪，可没多久门口就排起了队。"
+        }
+      ],
+      "mini_note": "常用 raise a few eyebrows 或 raise eyebrows among investors。通常暗示做法有些反常，未必引起公开反对。留意原句还借用了 raise prices 的另一义。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 277",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Where can you find the world’s most underrated museum?",
+      "official_url": "https://www.economist.com/search?q=Where%20can%20you%20find%20the%20world%E2%80%99s%20most%20underrated%20museum%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 277",
+          "article_title": "Where can you find the world’s most underrated museum?",
+          "official_url": "https://www.economist.com/search?q=Where%20can%20you%20find%20the%20world%E2%80%99s%20most%20underrated%20museum%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "plummet",
+      "pronunciation": "",
+      "meaning_en": "to fall suddenly and by a large amount",
+      "meaning_zh": "骤降；暴跌",
+      "sentence": "Yet this is not the only thing that has caused Mr Kast’s approval ratings to plummet.",
+      "sentence_zh": "然而，卡斯特的支持率暴跌还有其他原因。",
+      "alternatives": [
+        "plunge",
+        "drop sharply"
+      ],
+      "writing_examples": [
+        {
+          "en": "Temperatures plummeted overnight, leaving a thin layer of ice on the pond.",
+          "zh": "夜里气温骤降，池塘结了一层薄冰。"
+        },
+        {
+          "en": "Bookings plummeted after the hotel stopped offering refunds for cancellations.",
+          "zh": "酒店取消退订退款后，预订量骤降。"
+        }
+      ],
+      "mini_note": "常用不及物结构，主语可以是价格、人数或支持率。用 by 表示降幅，用 to 表示降到的数值。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 114",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Latin America’s new right-wing leaders are finding the going tough",
+      "official_url": "https://www.economist.com/search?q=Latin%20America%E2%80%99s%20new%20right-wing%20leaders%20are%20finding%20the%20going%20tough",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 114",
+          "article_title": "Latin America’s new right-wing leaders are finding the going tough",
+          "official_url": "https://www.economist.com/search?q=Latin%20America%E2%80%99s%20new%20right-wing%20leaders%20are%20finding%20the%20going%20tough"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "play down",
+      "pronunciation": "",
+      "meaning_en": "to make something seem less serious, important or significant than it really is",
+      "meaning_zh": "淡化；轻描淡写地处理",
+      "sentence": "Mr Trump has further appalled Gulf rulers by often playing down the damage caused by Iran.",
+      "sentence_zh": "特朗普经常淡化伊朗造成的损失，这进一步令海湾国家的统治者感到震惊。",
+      "alternatives": [
+        "downplay",
+        "minimise the significance of"
+      ],
+      "writing_examples": [
+        {
+          "en": "The airline played down the delays, but passengers had been waiting since dawn.",
+          "zh": "航空公司对延误轻描淡写，可乘客从清晨就一直在等。"
+        },
+        {
+          "en": "She played down her own role in the project and thanked the volunteers instead.",
+          "zh": "她淡化了自己在项目中的作用，转而向志愿者致谢。"
+        }
+      ],
+      "mini_note": "play down risks、concerns 或 damage 表示降低事情在听众心中的严重性。代词作宾语放在中间，如 play it down。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 202",
+      "category": "usage",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Gulf allies are angry with Donald Trump and Democrats alike",
+      "official_url": "https://www.economist.com/search?q=Gulf%20allies%20are%20angry%20with%20Donald%20Trump%20and%20Democrats%20alike",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 202",
+          "article_title": "Gulf allies are angry with Donald Trump and Democrats alike",
+          "official_url": "https://www.economist.com/search?q=Gulf%20allies%20are%20angry%20with%20Donald%20Trump%20and%20Democrats%20alike"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "pipe dream",
+      "pronunciation": "",
+      "meaning_en": "a hope or plan that is unlikely to come true because it is unrealistic",
+      "meaning_zh": "白日梦；不切实际的设想",
+      "sentence": "Until then Rosie the robot clearing the table is likely to remain a pipe dream.",
+      "sentence_zh": "在那之前，让机器人罗茜来收拾餐桌，多半仍只是个不切实际的想法。",
+      "alternatives": [
+        "unrealistic hope",
+        "wishful thinking"
+      ],
+      "writing_examples": [
+        {
+          "en": "A direct train to the coast remained a pipe dream until the tunnel finally secured funding.",
+          "zh": "直到隧道工程终于筹到资金，直达海边的火车才不再只是个空想。"
+        },
+        {
+          "en": "Without a paying customer, doubling production by next spring is a pipe dream.",
+          "zh": "连一个付费客户都没有，想在明年春天前把产量翻倍，未免不切实际。"
+        }
+      ],
+      "mini_note": "可说 remain a pipe dream 或 dismiss an idea as a pipe dream。语气往往比 ambitious 更否定，暗示眼下缺少实现的条件。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 36",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Should the European Union’s cohesion policy be phased out?",
+      "official_url": "https://www.economist.com/search?q=Should%20the%20European%20Union%E2%80%99s%20cohesion%20policy%20be%20phased%20out%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 36",
+          "article_title": "Should the European Union’s cohesion policy be phased out?",
+          "official_url": "https://www.economist.com/search?q=Should%20the%20European%20Union%E2%80%99s%20cohesion%20policy%20be%20phased%20out%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "percentage point",
+      "pronunciation": "",
+      "meaning_en": "a unit for expressing the numerical difference between two percentages",
+      "meaning_zh": "百分点",
+      "sentence": "For those earning between $1m and $2.5m, Mr Mamdani would increase the income-tax rate by two percentage points, and by three points for those earning more.",
+      "sentence_zh": "对收入介于 100 万至 250 万美元之间的人，马姆达尼拟把所得税税率上调两个百分点；对收入更高者拟上调三个百分点。",
+      "alternatives": [
+        "point (when percentages are clear)",
+        "a point of difference between two percentages"
+      ],
+      "writing_examples": [
+        {
+          "en": "The share of homes with solar panels rose by three percentage points, from 12% to 15%.",
+          "zh": "安装太阳能板的住宅占比从 12% 升到 15%，提高了三个百分点。"
+        },
+        {
+          "en": "There was only a one-percentage-point gap between the two candidates in the final poll.",
+          "zh": "最后一次民调中，两位候选人的支持率仅差一个百分点。"
+        }
+      ],
+      "mini_note": "从 4% 升到 5% 是上升 1 个百分点，相对增幅则是 25%。作复合定语写 a one-percentage-point increase，单独作数量用 one percentage point。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 94",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "The millionaires v Zohran Mamdani",
+      "official_url": "https://www.economist.com/search?q=The%20millionaires%20v%20Zohran%20Mamdani",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 94",
+          "article_title": "The millionaires v Zohran Mamdani",
+          "official_url": "https://www.economist.com/search?q=The%20millionaires%20v%20Zohran%20Mamdani"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "on balance",
+      "pronunciation": "",
+      "meaning_en": "after considering all the important facts and arguments",
+      "meaning_zh": "权衡之后；总的来看",
+      "sentence": "But the courts’ rapid adoption of AI tools looks, on balance, a gain for justice.",
+      "sentence_zh": "不过总体来看，法院迅速采用人工智能工具似乎有利于司法。",
+      "alternatives": [
+        "all things considered",
+        "on the whole"
+      ],
+      "writing_examples": [
+        {
+          "en": "The flat is smaller than we wanted, but on balance it’s the better choice because we can walk to work.",
+          "zh": "这套公寓比我们想要的小，但走路就能上班，权衡下来还是它更合适。"
+        },
+        {
+          "en": "On balance, the trial was a success. Customer complaints fell even though deliveries took slightly longer.",
+          "zh": "总的来看，试运行是成功的。虽然送货时间略有延长，但顾客投诉少了。"
+        }
+      ],
+      "mini_note": "常放句首，也可像原文一样放在句中，用逗号隔开。适合在利弊并存时给出总体判断。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 29",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "A surprising, welcome shift in China’s justice system",
+      "official_url": "https://www.economist.com/search?q=A%20surprising%2C%20welcome%20shift%20in%20China%E2%80%99s%20justice%20system",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 29",
+          "article_title": "A surprising, welcome shift in China’s justice system",
+          "official_url": "https://www.economist.com/search?q=A%20surprising%2C%20welcome%20shift%20in%20China%E2%80%99s%20justice%20system"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "off the books",
+      "pronunciation": "",
+      "meaning_en": "not entered in official or financial records",
+      "meaning_zh": "未入账；不见于正式记录",
+      "sentence": "The vast majority of the money spent is off the books.",
+      "sentence_zh": "所花的钱绝大部分没有列入正式账目。",
+      "alternatives": [
+        "unrecorded",
+        "outside the official accounts"
+      ],
+      "writing_examples": [
+        {
+          "en": "The inspector found that several workers had been paid off the books.",
+          "zh": "检查人员发现，几名工人的工资没有入账。"
+        },
+        {
+          "en": "The journalist spent months investigating off-the-books payments linked to the project.",
+          "zh": "记者花了几个月调查与该项目有关的未入账付款。"
+        }
+      ],
+      "mini_note": "原文说开支没有列入正式记录，常搭配 pay someone off the books。作名词前的定语可写 off-the-books payments，通常暗示规避正规记录。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 68",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "India’s lawmakers have just made things worse",
+      "official_url": "https://www.economist.com/search?q=India%E2%80%99s%20lawmakers%20have%20just%20made%20things%20worse",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 68",
+          "article_title": "India’s lawmakers have just made things worse",
+          "official_url": "https://www.economist.com/search?q=India%E2%80%99s%20lawmakers%20have%20just%20made%20things%20worse"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "of all political stripes",
+      "pronunciation": "",
+      "meaning_en": "holding a wide range of political views or belonging to many different political groups",
+      "meaning_zh": "各政治立场的；来自各政治派别的",
+      "sentence": "But nine months after his inauguration his administration has managed to alienate people of all political stripes.",
+      "sentence_zh": "但他就职九个月后，这届政府已经把各个政治派别的人都得罪了。",
+      "alternatives": [
+        "across the political spectrum",
+        "from across the political divide"
+      ],
+      "writing_examples": [
+        {
+          "en": "Voters of all political stripes backed the plan to preserve the riverside park.",
+          "zh": "不同政治立场的选民都支持保留河滨公园的计划。"
+        },
+        {
+          "en": "Mayors of all political stripes asked for clearer rules on emergency funding.",
+          "zh": "来自各政治派别的市长都要求把紧急资金拨付规则说明白。"
+        }
+      ],
+      "mini_note": "作后置修饰语，常接在 voters、lawmakers、commentators 等复数名词之后。stripes 在这里比喻派别，范围可超出政党归属。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 113",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Latin America’s new right-wing leaders are finding the going tough",
+      "official_url": "https://www.economist.com/search?q=Latin%20America%E2%80%99s%20new%20right-wing%20leaders%20are%20finding%20the%20going%20tough",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 113",
+          "article_title": "Latin America’s new right-wing leaders are finding the going tough",
+          "official_url": "https://www.economist.com/search?q=Latin%20America%E2%80%99s%20new%20right-wing%20leaders%20are%20finding%20the%20going%20tough"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "murky",
+      "pronunciation": "",
+      "meaning_en": "unclear or poorly understood, often because details are missing or hard to verify",
+      "meaning_zh": "模糊不清的；不明朗的",
+      "sentence": "The details are still murky; it is unclear if the intercept succeeded.",
+      "sentence_zh": "细节仍不明朗，目前还不清楚拦截是否成功。",
+      "alternatives": [
+        "unclear",
+        "hard to verify"
+      ],
+      "writing_examples": [
+        {
+          "en": "The origins of the manuscript remain murky because the family kept no records.",
+          "zh": "这份手稿的来历仍不清楚，因为那家人没有留下记录。"
+        },
+        {
+          "en": "The details of the purchase remain murky, including who approved it.",
+          "zh": "这笔采购的细节仍不清楚，包括是谁批准的。"
+        }
+      ],
+      "mini_note": "a murky situation、murky details 常用于有待查明的事情。这个词也能写浑浊的水或昏暗的光线，给抽象的「不清楚」增加画面感。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 190",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Space: The final frontier of war",
+      "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 190",
+          "article_title": "Space: The final frontier of war",
+          "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "leave someone in the lurch",
+      "pronunciation": "",
+      "meaning_en": "to leave someone without the help or resources they were counting on, when they need them",
+      "meaning_zh": "在紧要关头撂下某人；让某人陷入困境而无从求援",
+      "sentence": "Two American steelmakers left in the lurch had to turn to the spot market.",
+      "sentence_zh": "两家美国钢企突然没了指望，只得转向现货市场采购。",
+      "alternatives": [
+        "leave someone stranded",
+        "leave someone high and dry"
+      ],
+      "writing_examples": [
+        {
+          "en": "The caterer pulled out the night before the wedding and left us in the lurch.",
+          "zh": "餐饮供应商在婚礼前一晚临时退出，让我们一下子没了着落。"
+        },
+        {
+          "en": "Local clubs will be left in the lurch if the council closes the sports hall without offering another venue.",
+          "zh": "地方议会要是关闭体育馆又不另找场地，当地的俱乐部就没地方活动了。"
+        }
+      ],
+      "mini_note": "常见 leave someone in the lurch，也常用被动 be left in the lurch。这个习语强调原本有所依靠，却突然失去了帮助。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 233",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+      "official_url": "https://www.economist.com/search?q=Do%20blacklisted%20Russian%20firms%20still%20channel%20a%20vital%20alloy%20to%20America%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 233",
+          "article_title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+          "official_url": "https://www.economist.com/search?q=Do%20blacklisted%20Russian%20firms%20still%20channel%20a%20vital%20alloy%20to%20America%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "land someone in the dock",
+      "pronunciation": "",
+      "meaning_en": "to cause someone to face trial as a defendant in a criminal case",
+      "meaning_zh": "使某人沦为刑事被告；使某人站上被告席",
+      "sentence": "But such efforts may land the lawyers themselves in the dock.",
+      "sentence_zh": "然而，这些努力可能反而让律师自己站上被告席。",
+      "alternatives": [
+        "put someone on trial",
+        "lead to someone facing criminal charges"
+      ],
+      "writing_examples": [
+        {
+          "en": "Falsifying those invoices landed the company’s former treasurer in the dock.",
+          "zh": "伪造那些发票让公司前财务主管成了刑事被告。"
+        },
+        {
+          "en": "The journalist traced the decision that had landed two senior officials in the dock.",
+          "zh": "记者追查了那项让两名高级官员站上被告席的决定。"
+        }
+      ],
+      "mini_note": "英式新闻表达，dock 指法庭上被告所在的席位。常用某种行为或错误作主语。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 27",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "A surprising, welcome shift in China’s justice system",
+      "official_url": "https://www.economist.com/search?q=A%20surprising%2C%20welcome%20shift%20in%20China%E2%80%99s%20justice%20system",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 27",
+          "article_title": "A surprising, welcome shift in China’s justice system",
+          "official_url": "https://www.economist.com/search?q=A%20surprising%2C%20welcome%20shift%20in%20China%E2%80%99s%20justice%20system"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "just short of",
+      "pronunciation": "",
+      "meaning_en": "slightly below a number, amount, distance or target",
+      "meaning_zh": "差一点到……；略低于……",
+      "sentence": "They make up just short of 10% of the country’s exports (see chart).",
+      "sentence_zh": "这两个行业占加拿大出口额的比重略低于 10%（见图表）。",
+      "alternatives": [
+        "just under",
+        "slightly below"
+      ],
+      "writing_examples": [
+        {
+          "en": "The renovation came in at just short of £20,000.",
+          "zh": "这次翻修的最终费用比两万英镑略低一点。"
+        },
+        {
+          "en": "We turned back just short of the summit when the fog thickened.",
+          "zh": "快到山顶时雾变浓了，我们只好掉头折返。"
+        }
+      ],
+      "mini_note": "常用于数字、距离或目标前，如 just short of £500。just 强调只差一点，short of 单独使用时差距可以更大。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 119",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Can a deal with Donald Trump save Canada’s carmakers?",
+      "official_url": "https://www.economist.com/search?q=Can%20a%20deal%20with%20Donald%20Trump%20save%20Canada%E2%80%99s%20carmakers%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 119",
+          "article_title": "Can a deal with Donald Trump save Canada’s carmakers?",
+          "official_url": "https://www.economist.com/search?q=Can%20a%20deal%20with%20Donald%20Trump%20save%20Canada%E2%80%99s%20carmakers%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "jockey for",
+      "pronunciation": "",
+      "meaning_en": "to compete with others, often through strategic manoeuvring, for a position or advantage",
+      "meaning_zh": "为争夺……而角力；想方设法谋取",
+      "sentence": "The world’s great and middle powers are jockeying for military advantage there as they do on land, on sea, in the air and in cyberspace.",
+      "sentence_zh": "各大国和中等强国正在太空争夺军事优势，就像它们在陆地、海上、空中和网络空间所做的那样。",
+      "alternatives": [
+        "vie for",
+        "manoeuvre to gain"
+      ],
+      "writing_examples": [
+        {
+          "en": "Several publishers are jockeying for the rights to the novelist’s next book.",
+          "zh": "几家出版社正在角力，争取拿下这位小说家下一部书的出版权。"
+        },
+        {
+          "en": "Local councillors began jockeying for position as soon as the chair announced her retirement.",
+          "zh": "委员会主席刚宣布退休，地方议员们就开始为争取有利位置而相互较劲。"
+        }
+      ],
+      "mini_note": "常见 jockey for position、jockey for influence。jockeying 强调参赛者会调整策略、相互较劲，语气比普通的 compete for 更形象。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 191",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Space: The final frontier of war",
+      "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 191",
+          "article_title": "Space: The final frontier of war",
+          "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "in turn",
+      "pronunciation": "",
+      "meaning_en": "as a consequence of what has just been mentioned",
+      "meaning_zh": "进而；又引发下一步变化",
+      "sentence": "That is making people anxious, which in turn is prompting ever more ferocious repression from Mr Putin’s regime.",
+      "sentence_zh": "这让民众感到焦虑，进而促使普京政权采取愈发严厉的镇压手段。",
+      "alternatives": [
+        "as a result",
+        "consequently"
+      ],
+      "writing_examples": [
+        {
+          "en": "The café started opening earlier, which in turn brought in more commuters before work.",
+          "zh": "咖啡馆提前开门，吸引了更多上班前顺路来买咖啡的人。"
+        },
+        {
+          "en": "Once we let customers track their orders online, they called less often. That, in turn, gave our staff more time to deal with complicated cases.",
+          "zh": "顾客可以在线查询订单后，打来的电话少了。这样一来，员工也腾出了更多时间处理复杂的问题。"
+        }
+      ],
+      "mini_note": "which in turn ... 常用来把前一环的结果接成后一环的原因。表示顺序时，in turn 也可译为“轮流”或“依次”。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 46",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "Russia is responding to a souring economy with greater repression",
+      "official_url": "https://www.economist.com/search?q=Russia%20is%20responding%20to%20a%20souring%20economy%20with%20greater%20repression",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 46",
+          "article_title": "Russia is responding to a souring economy with greater repression",
+          "official_url": "https://www.economist.com/search?q=Russia%20is%20responding%20to%20a%20souring%20economy%20with%20greater%20repression"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "in the long run",
+      "pronunciation": "",
+      "meaning_en": "over a long period, especially when the eventual effects are considered",
+      "meaning_zh": "从长远看；长远而言",
+      "sentence": "But in the long run it is surely not a good thing.",
+      "sentence_zh": "但从长远看，这肯定不是件好事。",
+      "alternatives": [
+        "over the long term",
+        "in the longer term"
+      ],
+      "writing_examples": [
+        {
+          "en": "Training a second person to run the machine takes time, but it will make the workshop more reliable in the long run.",
+          "zh": "再培训一个人来操作这台机器需要时间，但长远看能让车间运转得更稳。"
+        },
+        {
+          "en": "In the long run, a bicycle that can be repaired easily may cost less to own.",
+          "zh": "从长远看，一辆容易维修的自行车用起来可能更省钱。"
+        }
+      ],
+      "mini_note": "常用于评价现在的决定或做法日后会产生什么影响。常见搭配有 save money in the long run 和 pay off in the long run。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 231",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "America needs more Buffett, less bitcoin",
+      "official_url": "https://www.economist.com/search?q=America%20needs%20more%20Buffett%2C%20less%20bitcoin",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 231",
+          "article_title": "America needs more Buffett, less bitcoin",
+          "official_url": "https://www.economist.com/search?q=America%20needs%20more%20Buffett%2C%20less%20bitcoin"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "hunker down",
+      "pronunciation": "",
+      "meaning_en": "to settle somewhere for a period of concentrated work, or to take shelter and wait",
+      "meaning_zh": "安下心来埋头做事；躲进安全处等待",
+      "sentence": "More than 70 years later Venier’s great-nephew, Davide Cantoni, hunkered down in Italy’s national archive to read everything he could find about the programme.",
+      "sentence_zh": "七十多年后，韦尼耶的侄孙达维德·坎托尼在意大利国家档案馆埋头查阅，凡是找得到的有关该项目的资料，他都读了一遍。",
+      "alternatives": [
+        "settle in and get to work",
+        "take shelter and wait it out"
+      ],
+      "writing_examples": [
+        {
+          "en": "We hunkered down in a corner of the library to finish our presentations.",
+          "zh": "我们在图书馆找了个角落，坐下来埋头做完演示材料。"
+        },
+        {
+          "en": "With the roads blocked by snow, the hikers hunkered down in a cabin until morning.",
+          "zh": "雪封住了道路，徒步者只好在小屋里避雪，等到天亮。"
+        }
+      ],
+      "mini_note": "常见 hunker down to finish a project，强调暂时安顿下来集中做事。hunker down until the storm passes 则强调躲避、等局势过去。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 256",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "A research-fraud scandal rattles economics",
+      "official_url": "https://www.economist.com/search?q=A%20research-fraud%20scandal%20rattles%20economics",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 256",
+          "article_title": "A research-fraud scandal rattles economics",
+          "official_url": "https://www.economist.com/search?q=A%20research-fraud%20scandal%20rattles%20economics"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "have serious consequences for",
+      "pronunciation": "",
+      "meaning_en": "to cause or risk causing major harm or disruption to someone or something",
+      "meaning_zh": "给……带来严重后果；对……造成严重影响",
+      "sentence": "Military escalation in space could have serious consequences for the people on Earth below.",
+      "sentence_zh": "太空中的军事冲突一旦升级，可能给地球上的人们带来严重后果。",
+      "alternatives": [
+        "have major repercussions for",
+        "seriously affect"
+      ],
+      "writing_examples": [
+        {
+          "en": "Closing the last branch in town would have serious consequences for people who rely on cash.",
+          "zh": "关掉镇上最后一家银行网点，会给依赖现金的人带来严重影响。"
+        },
+        {
+          "en": "A two-week power cut could have serious consequences for farms that need to keep milk cold.",
+          "zh": "停电两周可能会给那些需要冷藏牛奶的农场带来严重后果。"
+        }
+      ],
+      "mini_note": "for 后接受影响的人或事。要说明后果由什么引起，可用 the consequences of，例如 the consequences of missing a deadline。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 191",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Space: The final frontier of war",
+      "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 191",
+          "article_title": "Space: The final frontier of war",
+          "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "hair-raising",
+      "pronunciation": "",
+      "meaning_en": "so frightening or tense that it makes people feel alarmed",
+      "meaning_zh": "令人毛骨悚然的；惊险得让人捏把汗的",
+      "sentence": "It is a hair-raising moment.",
+      "sentence_zh": "这一刻令人心惊。",
+      "alternatives": [
+        "terrifying",
+        "nerve-racking"
+      ],
+      "writing_examples": [
+        {
+          "en": "The last few minutes of the rescue were hair-raising, even for the experienced crew.",
+          "zh": "救援最后几分钟险象环生，连经验丰富的队员都捏了一把汗。"
+        },
+        {
+          "en": "The memoir opens with a hair-raising account of a night spent lost in the mountains.",
+          "zh": "这本回忆录一开头，就讲述了作者在山里迷路过夜的惊险经历。"
+        }
+      ],
+      "mini_note": "hair-raising 可直接修饰 moment、ride 或 account，也可以跟在 be 后作表语。它常比 unsettling 更强烈，着重当时的惊惧或紧张。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 20",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "How to stave off a cryptographic crisis",
+      "official_url": "https://www.economist.com/search?q=How%20to%20stave%20off%20a%20cryptographic%20crisis",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 20",
+          "article_title": "How to stave off a cryptographic crisis",
+          "official_url": "https://www.economist.com/search?q=How%20to%20stave%20off%20a%20cryptographic%20crisis"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "go to press",
+      "pronunciation": "",
+      "meaning_en": "to reach the point at which a publication is sent for printing or its content is finalised",
+      "meaning_zh": "付印；出版前定稿",
+      "sentence": "As The Economist went to press, the specifics of the breakthroughs remained unclear.",
+      "sentence_zh": "截至《经济学人》付印时，这些突破的具体情况仍不明朗。",
+      "alternatives": [
+        "be sent to the printers",
+        "reach the publication deadline"
+      ],
+      "writing_examples": [
+        {
+          "en": "The election results came in just before the paper went to press.",
+          "zh": "选举结果在报纸付印前才公布。"
+        },
+        {
+          "en": "As the guide went to press, the museum still hadn’t confirmed its summer opening hours.",
+          "zh": "这份指南付印时，博物馆还没确定夏季开放时间。"
+        }
+      ],
+      "mini_note": "报刊常用 as we went to press 或 before the issue went to press 交代截稿时点。press 在这里指印刷出版。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 262",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "AI has weakened the cryptography underpinning the digital economy",
+      "official_url": "https://www.economist.com/search?q=AI%20has%20weakened%20the%20cryptography%20underpinning%20the%20digital%20economy",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 262",
+          "article_title": "AI has weakened the cryptography underpinning the digital economy",
+          "official_url": "https://www.economist.com/search?q=AI%20has%20weakened%20the%20cryptography%20underpinning%20the%20digital%20economy"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "go one’s own way",
+      "pronunciation": "",
+      "meaning_en": "to act independently or choose a different course from other people or groups",
+      "meaning_zh": "走自己的路；选择独立行事",
+      "sentence": "Artificial intelligence has boomed since Britain went its own way.",
+      "sentence_zh": "自英国脱欧、选择独自走自己的路以来，人工智能行业一直蓬勃发展。",
+      "alternatives": [
+        "take an independent route",
+        "chart one’s own course"
+      ],
+      "writing_examples": [
+        {
+          "en": "When the publishers pressed for a sequel, she went her own way and wrote a memoir.",
+          "zh": "出版商催她写续集，她却选择按自己的想法写了一本回忆录。"
+        },
+        {
+          "en": "The smaller shops went their own way and stayed closed on Sundays.",
+          "zh": "这些小店自行决定，周日仍然停业。"
+        }
+      ],
+      "mini_note": "这里的 way 是做事路线。主语不同，one’s 要变，如 we went our own way。若形容双方分开，可说 go their separate ways。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 164",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "British AI has benefited from Brexit",
+      "official_url": "https://www.economist.com/search?q=British%20AI%20has%20benefited%20from%20Brexit",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 164",
+          "article_title": "British AI has benefited from Brexit",
+          "official_url": "https://www.economist.com/search?q=British%20AI%20has%20benefited%20from%20Brexit"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "go beyond",
+      "pronunciation": "",
+      "meaning_en": "to extend past a stated limit, scope or set of considerations",
+      "meaning_zh": "超出……；不限于……",
+      "sentence": "But the sector’s importance goes beyond its revenues.",
+      "sentence_zh": "不过，这个行业的重要性不只体现在营收上。",
+      "alternatives": [
+        "extend beyond",
+        "be more than"
+      ],
+      "writing_examples": [
+        {
+          "en": "The new role goes beyond answering calls. You’ll also train new staff and track recurring problems.",
+          "zh": "新岗位不只是接电话，还要培训新员工，并跟踪反复出现的问题。"
+        },
+        {
+          "en": "The value of the garden goes beyond the food it produces. It’s one of the few places where neighbours see each other regularly.",
+          "zh": "这座花园的价值不只是种出食物。邻居们能经常见面的地方不多，这里就是其中之一。"
+        }
+      ],
+      "mini_note": "beyond 后可接名词或动词 -ing。适合先提到大家熟悉的一面，再引出更广的范围。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 119",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Can a deal with Donald Trump save Canada’s carmakers?",
+      "official_url": "https://www.economist.com/search?q=Can%20a%20deal%20with%20Donald%20Trump%20save%20Canada%E2%80%99s%20carmakers%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 119",
+          "article_title": "Can a deal with Donald Trump save Canada’s carmakers?",
+          "official_url": "https://www.economist.com/search?q=Can%20a%20deal%20with%20Donald%20Trump%20save%20Canada%E2%80%99s%20carmakers%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "gain a foothold",
+      "pronunciation": "",
+      "meaning_en": "to establish a starting position that makes it possible to advance or expand",
+      "meaning_zh": "取得立足点；初步站稳脚跟",
+      "sentence": "Given the complexity of the industry, all previous attempts since the 1960s to gain a foothold in this area had failed.",
+      "sentence_zh": "由于这一行业复杂，自 20 世纪 60 年代以来，过去所有试图在该领域站稳脚跟的努力都失败了。",
+      "alternatives": [
+        "establish an initial presence",
+        "get a foot in the door"
+      ],
+      "writing_examples": [
+        {
+          "en": "The local brand gained a foothold in Japan by selling through one department store.",
+          "zh": "这个本土品牌先通过一家百货商店销售，在日本市场取得了立足点。"
+        },
+        {
+          "en": "The apprenticeship helped her gain a foothold in a profession that was hard to break into.",
+          "zh": "学徒经历帮助她在一个很难入行的职业里初步站稳脚跟。"
+        }
+      ],
+      "mini_note": "常说 gain a foothold in a market 或 get a foothold in an industry。它强调刚进入并有了继续发展的基础，语气比 dominate 弱得多。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 42",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "India is building the electronics stack from the ground up",
+      "official_url": "https://www.economist.com/search?q=India%20is%20building%20the%20electronics%20stack%20from%20the%20ground%20up",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 42",
+          "article_title": "India is building the electronics stack from the ground up",
+          "official_url": "https://www.economist.com/search?q=India%20is%20building%20the%20electronics%20stack%20from%20the%20ground%20up"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "fill in the gaps",
+      "pronunciation": "",
+      "meaning_en": "to supply or infer missing details so that something becomes complete or understandable",
+      "meaning_zh": "填补缺漏；补足缺失的细节",
+      "sentence": "This lets the reader’s imagination fill in the gaps, and makes Middle-earth more memorable.",
+      "sentence_zh": "这让读者用想象力补足未写明的细节，也让中土世界更令人难忘。",
+      "alternatives": [
+        "supply the missing details",
+        "complete the picture"
+      ],
+      "writing_examples": [
+        {
+          "en": "The office diary gave us a rough timeline, and interviews with former staff filled in the gaps.",
+          "zh": "办公室日志给出了大致的时间线，对前员工的访谈补全了缺失的细节。"
+        },
+        {
+          "en": "The recipe assumes you know how to make the dough, so I watched a video to fill in the gaps.",
+          "zh": "食谱默认你已经会和面，我就看了个视频把这一步补上。"
+        }
+      ],
+      "mini_note": "缺漏可以是信息或知识，也可以是服务或人手。这里指读者根据线索自行想象，常见 let readers fill in the gaps。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 289",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Why J.R.R. Tolkien never goes out of date",
+      "official_url": "https://www.economist.com/search?q=Why%20J.R.R.%20Tolkien%20never%20goes%20out%20of%20date",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 289",
+          "article_title": "Why J.R.R. Tolkien never goes out of date",
+          "official_url": "https://www.economist.com/search?q=Why%20J.R.R.%20Tolkien%20never%20goes%20out%20of%20date"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "far-flung",
+      "pronunciation": "",
+      "meaning_en": "situated very far away from a centre or spread across distant places",
+      "meaning_zh": "遥远偏僻的；分布各地的",
+      "sentence": "Enthusiasts trek to far-flung places to appreciate art—and post artsy photos of themselves looking at it.",
+      "sentence_zh": "爱好者长途跋涉到偏远地方欣赏艺术，也会发些颇有艺术腔调的观展自拍。",
+      "alternatives": [
+        "remote",
+        "widely dispersed"
+      ],
+      "writing_examples": [
+        {
+          "en": "The clinic sends a van to far-flung villages twice a month.",
+          "zh": "这家诊所每月两次派车到偏远村庄提供服务。"
+        },
+        {
+          "en": "The quarterly meeting brings together staff from the charity’s far-flung offices.",
+          "zh": "这家慈善机构通过季度会议，让分布各地办事处的员工聚在一起。"
+        }
+      ],
+      "mini_note": "far-flung 常置于名词前，如 far-flung islands 或 far-flung offices。前者强调所在之处偏远，后者强调多个地点分布很广。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 279",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Where can you find the world’s most underrated museum?",
+      "official_url": "https://www.economist.com/search?q=Where%20can%20you%20find%20the%20world%E2%80%99s%20most%20underrated%20museum%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 279",
+          "article_title": "Where can you find the world’s most underrated museum?",
+          "official_url": "https://www.economist.com/search?q=Where%20can%20you%20find%20the%20world%E2%80%99s%20most%20underrated%20museum%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "enduring",
+      "pronunciation": "",
+      "meaning_en": "continuing to exist, matter or be felt for a long time",
+      "meaning_zh": "持久的；长久不衰的",
+      "sentence": "Momentum towards an enduring partnership between Japan and South Korea seems to be stronger than at any time this century.",
+      "sentence_zh": "日本与韩国建立长期伙伴关系的势头，似乎比本世纪任何时候都更强劲。",
+      "alternatives": [
+        "lasting",
+        "long-standing"
+      ],
+      "writing_examples": [
+        {
+          "en": "The two laboratories formed an enduring partnership after their first joint project.",
+          "zh": "两家实验室在首次合作后建立了长期伙伴关系。"
+        },
+        {
+          "en": "The novel’s enduring appeal lies in the way it captures family life.",
+          "zh": "这部小说经久不衰的魅力，在于它对家庭生活的刻画。"
+        }
+      ],
+      "mini_note": "enduring partnership、appeal 或 influence 都强调经过时间仍能延续。lasting 在日常语境中更常见，enduring 也带有经得住变化的意味。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 57",
+      "category": "usage",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "K-Pop diplomacy: Japan and South Korea are becoming friends",
+      "official_url": "https://www.economist.com/search?q=K-Pop%20diplomacy%3A%20Japan%20and%20South%20Korea%20are%20becoming%20friends",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 57",
+          "article_title": "K-Pop diplomacy: Japan and South Korea are becoming friends",
+          "official_url": "https://www.economist.com/search?q=K-Pop%20diplomacy%3A%20Japan%20and%20South%20Korea%20are%20becoming%20friends"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "eat into",
+      "pronunciation": "",
+      "meaning_en": "to gradually use up or reduce something valuable, such as time, profits or market share",
+      "meaning_zh": "逐渐消耗；侵蚀；挤占",
+      "sentence": "Most worrying to lawmakers is the risk that frontier models will eat into Britain’s niche in AI applications.",
+      "sentence_zh": "立法者最担心的是，前沿模型可能逐步蚕食英国在人工智能应用细分市场的优势。",
+      "alternatives": [
+        "erode",
+        "cut into"
+      ],
+      "writing_examples": [
+        {
+          "en": "Rising delivery costs are eating into the bakery’s profits.",
+          "zh": "不断上涨的配送成本正在侵蚀面包店的利润。"
+        },
+        {
+          "en": "A longer commute would eat into the time I spend with my children.",
+          "zh": "通勤时间再长一些，就会挤占我陪孩子的时间。"
+        }
+      ],
+      "mini_note": "eat into 的宾语常是 savings、profits、market share 或 spare time。它强调有价值的资源被蚕食，常暗含持续或累积的损耗。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 167",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "British AI has benefited from Brexit",
+      "official_url": "https://www.economist.com/search?q=British%20AI%20has%20benefited%20from%20Brexit",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 167",
+          "article_title": "British AI has benefited from Brexit",
+          "official_url": "https://www.economist.com/search?q=British%20AI%20has%20benefited%20from%20Brexit"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "draw on",
+      "pronunciation": "",
+      "meaning_en": "to use knowledge, experience or resources that are already available",
+      "meaning_zh": "运用；借鉴；利用已有资源",
+      "sentence": "With no experience of space war to draw on, military theorists still struggle to conceptualise it.",
+      "sentence_zh": "没有太空战争的实际经验可借鉴，军事理论家至今仍难以构想太空战争的形态。",
+      "alternatives": [
+        "make use of",
+        "tap into"
+      ],
+      "writing_examples": [
+        {
+          "en": "The architects drew on local building traditions when designing the new school.",
+          "zh": "建筑师设计这所新学校时借鉴了当地的建筑传统。"
+        },
+        {
+          "en": "During the strike, the charity had to draw on its reserves to keep the food bank open.",
+          "zh": "罢工期间，慈善机构不得不动用储备资金，让食物银行继续开放。"
+        }
+      ],
+      "mini_note": "常见 draw on past experience、draw on archives，主语借助已有材料或经验完成某件事。可以放在名词后写成 experience to draw on。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 194",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Space: The final frontier of war",
+      "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 194",
+          "article_title": "Space: The final frontier of war",
+          "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "drag one’s heels",
+      "pronunciation": "",
+      "meaning_en": "to delay doing something because one is unwilling, hesitant or slow to act",
+      "meaning_zh": "拖着不办；迟迟不行动",
+      "sentence": "That means cleaning up the banks, yet the government is dragging its heels.",
+      "sentence_zh": "这就意味着要整顿银行，可政府却迟迟不行动。",
+      "alternatives": [
+        "drag one’s feet",
+        "stall"
+      ],
+      "writing_examples": [
+        {
+          "en": "The landlord has been dragging his heels over repairs to the lift.",
+          "zh": "房东一直拖着不修电梯。"
+        },
+        {
+          "en": "We can’t keep dragging our heels on a decision while the venue is still available.",
+          "zh": "场地现在还有空档，我们不能再拖着不作决定了。"
+        }
+      ],
+      "mini_note": "英语也说 drag one’s feet，常搭配 over an issue 或 on a decision。这个说法往往带批评，暗示拖延和不情愿。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 132",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Hizbullah is refusing to give up its arms",
+      "official_url": "https://www.economist.com/search?q=Hizbullah%20is%20refusing%20to%20give%20up%20its%20arms",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 132",
+          "article_title": "Hizbullah is refusing to give up its arms",
+          "official_url": "https://www.economist.com/search?q=Hizbullah%20is%20refusing%20to%20give%20up%20its%20arms"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "dismiss something as",
+      "pronunciation": "",
+      "meaning_en": "to reject something by treating it as unimportant, untrue or unworthy of attention",
+      "meaning_zh": "把……斥为……；认为……不足为信或无需理会",
+      "sentence": "The Kremlin dismisses these claims as hostile propaganda.",
+      "sentence_zh": "克里姆林宫将这些说法斥为敌对宣传。",
+      "alternatives": [
+        "brush something off as",
+        "reject something as"
+      ],
+      "writing_examples": [
+        {
+          "en": "The board dismissed the proposal as too expensive until the team showed them the long-term savings.",
+          "zh": "董事会起初认为提案成本太高，不予考虑，直到团队算给他们看长远能省多少钱。"
+        },
+        {
+          "en": "I had dismissed the noise as a passing lorry, but it turned out to be the washing machine.",
+          "zh": "我原以为那动静是卡车经过，没当回事，结果是洗衣机发出来的。"
+        }
+      ],
+      "mini_note": "as 后可接名词或形容词，如 dismiss a claim as speculation 或 dismiss an idea as impractical。通常带有说话人轻视或否定某事的语气。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 191",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "Space: The final frontier of war",
+      "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 191",
+          "article_title": "Space: The final frontier of war",
+          "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "counterintuitive",
+      "pronunciation": "",
+      "meaning_en": "contrary to what a person would naturally expect or assume",
+      "meaning_zh": "违反直觉的；与第一反应相反的",
+      "sentence": "Much about fighting in space is counterintuitive.",
+      "sentence_zh": "太空作战的许多方面都与人们的直觉相反。",
+      "alternatives": [
+        "contrary to intuition",
+        "the opposite of what you would expect"
+      ],
+      "writing_examples": [
+        {
+          "en": "It may seem counterintuitive, but smarter traffic lights can shorten journeys without adding lanes.",
+          "zh": "这听起来可能有悖直觉，但有了更智能的交通信号灯，即使不加车道也能缩短车程。"
+        },
+        {
+          "en": "The trial produced a counterintuitive result: people bought less when the website offered more choices.",
+          "zh": "试运行结果出乎意料：网站给出的选择越多，人们反而买得越少。"
+        }
+      ],
+      "mini_note": "常见 a counterintuitive result、it may seem counterintuitive that…，适合引出有依据却出人意料的发现。unintuitive 多指设计难以理解或操作。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 195",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Space: The final frontier of war",
+      "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 195",
+          "article_title": "Space: The final frontier of war",
+          "official_url": "https://www.economist.com/search?q=Space%3A%20The%20final%20frontier%20of%20war"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "collective-action problem",
+      "pronunciation": "",
+      "meaning_en": "a situation in which a group would benefit from co-operation, but individuals have incentives not to contribute or to seek exceptions for themselves",
+      "meaning_zh": "集体行动难题；群体能从合作受益、各方却缺少合作动力的困境",
+      "sentence": "It is a classic collective-action problem, says one minister.",
+      "sentence_zh": "一位部长说，这是个典型的集体行动难题。",
+      "alternatives": [
+        "a group co-ordination dilemma",
+        "a conflict between individual incentives and shared interests"
+      ],
+      "writing_examples": [
+        {
+          "en": "Keeping the shared laundry room clean is a collective-action problem. Everyone wants it clean, but few people volunteer to do the work.",
+          "zh": "保持公共洗衣房整洁是个集体行动难题。人人都希望它干净，却没几个人愿意主动打扫。"
+        },
+        {
+          "en": "The fishing towns face a collective-action problem. All would benefit from letting stocks recover, but any one town loses income if it cuts its catch alone.",
+          "zh": "这些渔业城镇面临集体行动难题。让鱼群恢复对大家都有好处，但任何一座城镇单独减少捕捞量都会损失收入。"
+        }
+      ],
+      "mini_note": "常用于描述公共品、行业协调和环境治理。作复合定语时可写 collective-action problem，单独使用 collective action 时通常不加连字符。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 170",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "British business is divided on whether to rejoin the EU",
+      "official_url": "https://www.economist.com/search?q=British%20business%20is%20divided%20on%20whether%20to%20rejoin%20the%20EU",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 170",
+          "article_title": "British business is divided on whether to rejoin the EU",
+          "official_url": "https://www.economist.com/search?q=British%20business%20is%20divided%20on%20whether%20to%20rejoin%20the%20EU"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "chime with",
+      "pronunciation": "",
+      "meaning_en": "to agree with or be in harmony with an idea, aim or impression",
+      "meaning_zh": "与……吻合；与……相呼应",
+      "sentence": "Gramercy’s move chimed with the event’s motto: “Abu Dhabi: the capital to invest in, with and from”.",
+      "sentence_zh": "格拉默西的举动与活动口号相呼应：「阿布扎比：可以在此投资、与之合作投资，也可从这里走向全球投资的首都。」",
+      "alternatives": [
+        "be consistent with",
+        "echo"
+      ],
+      "writing_examples": [
+        {
+          "en": "The survey results chime with what shopkeepers have been telling us for months.",
+          "zh": "调查结果与店主们这几个月一直向我们反映的情况吻合。"
+        },
+        {
+          "en": "The decision to extend opening hours chimes with the library’s aim of serving shift workers.",
+          "zh": "延长开放时间的决定，与图书馆服务轮班工人的目标相呼应。"
+        }
+      ],
+      "mini_note": "在英式英语中，findings chime with earlier work 表示结论相吻合，a decision chimes with a stated aim 表示行动和目标相呼应。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 252",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "War or no war, Abu Dhabi wants to be the capital of capital",
+      "official_url": "https://www.economist.com/search?q=War%20or%20no%20war%2C%20Abu%20Dhabi%20wants%20to%20be%20the%20capital%20of%20capital",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 252",
+          "article_title": "War or no war, Abu Dhabi wants to be the capital of capital",
+          "official_url": "https://www.economist.com/search?q=War%20or%20no%20war%2C%20Abu%20Dhabi%20wants%20to%20be%20the%20capital%20of%20capital"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "capture the essence of",
+      "pronunciation": "",
+      "meaning_en": "to convey what is most important, distinctive or characteristic about something",
+      "meaning_zh": "抓住……的精髓；传达……最鲜明的特点",
+      "sentence": "With a rather tumescent, downward-drooping arrow, he managed to capture the essence of the article.",
+      "sentence_zh": "他用一支颇为鼓胀、向下弯垂的箭头，抓住了文章的主旨。",
+      "alternatives": [
+        "sum up what makes something distinctive",
+        "convey the defining quality of"
+      ],
+      "writing_examples": [
+        {
+          "en": "The photograph captures the essence of the town on a winter morning. The streets are quiet, but the bakery windows are already glowing.",
+          "zh": "这张照片拍出了小镇冬日清晨的神韵。街道很安静，面包店的窗户却已经亮了起来。"
+        },
+        {
+          "en": "The best sentence in your summary captures the essence of the argument without repeating all the evidence.",
+          "zh": "你摘要里写得最好的一句抓住了论证的要点，也省去了对证据的逐一复述。"
+        }
+      ],
+      "mini_note": "常用于评价照片、插画、描写或总结。essence 多用单数，of 后接被表现的对象。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 38",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Should the European Union’s cohesion policy be phased out?",
+      "official_url": "https://www.economist.com/search?q=Should%20the%20European%20Union%E2%80%99s%20cohesion%20policy%20be%20phased%20out%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 38",
+          "article_title": "Should the European Union’s cohesion policy be phased out?",
+          "official_url": "https://www.economist.com/search?q=Should%20the%20European%20Union%E2%80%99s%20cohesion%20policy%20be%20phased%20out%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "bend someone’s ear",
+      "pronunciation": "",
+      "meaning_en": "to talk at length to someone about something, often to press a point or ask for help",
+      "meaning_zh": "拉着某人说个不停；缠着某人讲一件事",
+      "sentence": "All believe spending a little money on bending a Eurocrat’s ear might reap rich rewards.",
+      "sentence_zh": "这些人都认为，只要花点钱找欧盟官员反复游说，就可能获得丰厚回报。",
+      "alternatives": [
+        "talk someone’s ear off",
+        "keep pressing someone about something"
+      ],
+      "writing_examples": [
+        {
+          "en": "A neighbour bent my ear about the plans for the park until I nearly missed my bus.",
+          "zh": "邻居拉着我没完没了地说公园改造计划，害我差点错过公交车。"
+        },
+        {
+          "en": "If you see the committee chair, could you bend her ear about keeping the library open on Sundays?",
+          "zh": "你要是见到委员会主席，能不能好好跟她说说图书馆周日开放的事？"
+        }
+      ],
+      "mini_note": "非正式且有时带点调侃。用 bend someone's ear about something 交代话题。run something by someone 通常只是简短征求意见。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 160",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "How to win friends and influence policymakers in Brussels",
+      "official_url": "https://www.economist.com/search?q=How%20to%20win%20friends%20and%20influence%20policymakers%20in%20Brussels",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 160",
+          "article_title": "How to win friends and influence policymakers in Brussels",
+          "official_url": "https://www.economist.com/search?q=How%20to%20win%20friends%20and%20influence%20policymakers%20in%20Brussels"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "be subordinate to",
+      "pronunciation": "",
+      "meaning_en": "to be less important or to have less authority than something or someone else",
+      "meaning_zh": "从属于……；重要性低于……",
+      "sentence": "Transparency was subordinate to trust.",
+      "sentence_zh": "相比透明度，信任更重要。",
+      "alternatives": [
+        "take second place to",
+        "be secondary to"
+      ],
+      "writing_examples": [
+        {
+          "en": "For this project, speed is subordinate to accuracy. We can move the deadline if we need more time to check the figures.",
+          "zh": "这个项目以准确为先。如果核对数据需要更多时间，我们可以推迟截止日期。"
+        },
+        {
+          "en": "The local office is subordinate to the regional director and needs her approval for major purchases.",
+          "zh": "地方办事处归区域主管领导，大额采购须经她审批。"
+        }
+      ],
+      "mini_note": "可说 X is subordinate to Y，表示发生冲突时以 Y 为先。形容词 subordinate 也可用于说明职级关系。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 228",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "America needs more Buffett, less bitcoin",
+      "official_url": "https://www.economist.com/search?q=America%20needs%20more%20Buffett%2C%20less%20bitcoin",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 228",
+          "article_title": "America needs more Buffett, less bitcoin",
+          "official_url": "https://www.economist.com/search?q=America%20needs%20more%20Buffett%2C%20less%20bitcoin"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "as close as someone gets to",
+      "pronunciation": "",
+      "meaning_en": "the closest equivalent or approximation that someone has or is likely to reach",
+      "meaning_zh": "所能达到的最接近……的程度；最接近……的事物",
+      "sentence": "This commercial juggernaut is as close as America gets to an established state religion.",
+      "sentence_zh": "在美国，最接近正式国教的，恐怕就是这股声势浩大的商业力量。",
+      "alternatives": [
+        "the closest thing to",
+        "the nearest equivalent to"
+      ],
+      "writing_examples": [
+        {
+          "en": "The Saturday market is as close as our town gets to a food festival.",
+          "zh": "周六集市算是我们镇上最接近美食节的活动。"
+        },
+        {
+          "en": "That half-hearted nod was as close as he got to admitting he was wrong.",
+          "zh": "他勉强点了点头，那已经是他最接近认错的一次了。"
+        }
+      ],
+      "mini_note": "句型 X is as close as Y gets to Z 用 X 和 Z 作比。to 是介词，后接名词或动名词。主语可换成机构或地方，如 as close as this town gets to a beach.",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 108",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "Why does Congress need to “protect” college sports?",
+      "official_url": "https://www.economist.com/search?q=Why%20does%20Congress%20need%20to%20%E2%80%9Cprotect%E2%80%9D%20college%20sports%3F",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 108",
+          "article_title": "Why does Congress need to “protect” college sports?",
+          "official_url": "https://www.economist.com/search?q=Why%20does%20Congress%20need%20to%20%E2%80%9Cprotect%E2%80%9D%20college%20sports%3F"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "ad hoc",
+      "pronunciation": "",
+      "meaning_en": "formed or done for a particular immediate need rather than as part of a regular arrangement",
+      "meaning_zh": "临时安排的；为处理特定问题而设的",
+      "sentence": "Oligarchs are being tapped for huge ad hoc payments.",
+      "sentence_zh": "寡头们正被要求缴纳巨额的临时款项。",
+      "alternatives": [
+        "arranged as needed",
+        "set up for a specific purpose"
+      ],
+      "writing_examples": [
+        {
+          "en": "We formed an ad hoc committee to decide how to use the unexpected donation.",
+          "zh": "我们成立了一个临时委员会，决定如何使用这笔意外收到的捐款。"
+        },
+        {
+          "en": "The library used to lend laptops on an ad hoc basis, but it now has a formal booking system.",
+          "zh": "图书馆过去根据临时需求出借笔记本电脑，现在有了正式的预约系统。"
+        }
+      ],
+      "mini_note": "常用于 ad hoc committee、ad hoc meeting 或 on an ad hoc basis。可表示按需安排，也可暗示缺少固定机制。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 18",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "How Putin’s war is wrecking Russia",
+      "official_url": "https://www.economist.com/search?q=How%20Putin%E2%80%99s%20war%20is%20wrecking%20Russia",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 18",
+          "article_title": "How Putin’s war is wrecking Russia",
+          "official_url": "https://www.economist.com/search?q=How%20Putin%E2%80%99s%20war%20is%20wrecking%20Russia"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "a magnet for",
+      "pronunciation": "",
+      "meaning_en": "a person, place or thing that strongly attracts a particular group or kind of activity",
+      "meaning_zh": "对……很有吸引力的地方或事物；容易吸引……",
+      "sentence": "Despite Brexit fears, London remains a magnet for talent from all around the world.",
+      "sentence_zh": "尽管有人担心脱欧的影响，伦敦仍然吸引着来自世界各地的人才。",
+      "alternatives": [
+        "a major draw for",
+        "a strong attraction for"
+      ],
+      "writing_examples": [
+        {
+          "en": "Cheap rents turned the old dock district into a magnet for young artists.",
+          "zh": "低廉的租金让旧码头区吸引了大批年轻艺术家。"
+        },
+        {
+          "en": "The clinic’s drop-in hours have made it a magnet for people who can’t take time off work.",
+          "zh": "这家诊所开放了免预约时段，吸引了许多请不了假的上班族。"
+        }
+      ],
+      "mini_note": "常用 be 或 become a magnet for + 名词。既能说吸引人才、资金，也能说招来麻烦，例如 a magnet for complaints。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 164",
+      "category": "interesting",
+      "tags": [
+        "curated",
+        "word"
+      ],
+      "article_title": "British AI has benefited from Brexit",
+      "official_url": "https://www.economist.com/search?q=British%20AI%20has%20benefited%20from%20Brexit",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 164",
+          "article_title": "British AI has benefited from Brexit",
+          "official_url": "https://www.economist.com/search?q=British%20AI%20has%20benefited%20from%20Brexit"
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "term": "a chorus of",
+      "pronunciation": "",
+      "meaning_en": "a number of people expressing a similar opinion or reaction at the same time",
+      "meaning_zh": "一片……声；很多人同时发出的同类声音",
+      "sentence": "On social media there is a growing chorus of complaints.",
+      "sentence_zh": "社交媒体上的抱怨声越来越多。",
+      "alternatives": [
+        "a wave of",
+        "a growing number of similar reactions"
+      ],
+      "writing_examples": [
+        {
+          "en": "The plan to close the playground drew a chorus of objections from local parents.",
+          "zh": "关闭游乐场的计划引来当地家长纷纷反对。"
+        },
+        {
+          "en": "When the band announced an extra show, the news was greeted with a chorus of cheers.",
+          "zh": "乐队宣布加演一场，现场顿时响起一片欢呼。"
+        }
+      ],
+      "mini_note": "chorus 原指合唱，这里常用来形容多人的反应汇在一起。新闻中常见 a chorus of complaints、a chorus of criticism 或 a chorus of approval。",
+      "source": "The Economist · 2026-12-12",
+      "issue": "2026-12-12",
+      "page": "2026-12-12 · p. 76",
+      "category": "common",
+      "tags": [
+        "curated",
+        "phrase"
+      ],
+      "article_title": "China shelters its universities and their staff from outsiders",
+      "official_url": "https://www.economist.com/search?q=China%20shelters%20its%20universities%20and%20their%20staff%20from%20outsiders",
+      "issues": [
+        "2026-12-12"
+      ],
+      "occurrences": [
+        {
+          "issue": "2026-12-12",
+          "page": "2026-12-12 · p. 76",
+          "article_title": "China shelters its universities and their staff from outsiders",
+          "official_url": "https://www.economist.com/search?q=China%20shelters%20its%20universities%20and%20their%20staff%20from%20outsiders"
+        }
+      ],
+      "occurrence_count": 1
+    },
     {
       "term": "when the pressure is on",
       "pronunciation": "",
@@ -37998,148 +40920,148 @@
   ],
   "latest_reads": [
     {
-      "title": "Jensen Huang’s testimony will not get Congress off his back",
-      "summary": "Nvidia’s boss fails to settle lawmakers’ doubts",
-      "published": "Thu, 03 Dec 2026 18:44:40 +0000",
-      "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-will-not-get-congress-off-his-back"
+      "title": "What the biggest and newest Guggenheim reveals",
+      "summary": "Art museums are brands as well as buildings",
+      "published": "Thu, 10 Dec 2026 18:32:13 +0000",
+      "link": "https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals"
     },
     {
-      "title": "What to watch this week",
-      "summary": "Our recommendations this week go back in time",
-      "published": "Thu, 03 Dec 2026 17:37:23 +0000",
-      "link": "https://www.economist.com/culture/2026/12/03/what-to-watch-this-week"
+      "title": "The Ukraine war is among the deadliest in two centuries",
+      "summary": "Our analysis of historical conflicts",
+      "published": "Thu, 10 Dec 2026 18:18:02 +0000",
+      "link": "https://www.economist.com/graphic-detail/2026/12/10/the-ukraine-war-is-among-the-deadliest-in-two-centuries"
     },
     {
-      "title": "The art of the auctioneer",
-      "summary": "Our podcast on markets, the economy and business. This week, where culture meets capitalism",
-      "published": "Thu, 03 Dec 2026 16:45:41 +0000",
-      "link": "https://www.economist.com/podcasts/2026/12/03/the-art-of-the-auctioneer"
+      "title": "A trip to the home of IKEA",
+      "summary": "Our podcast on markets, the economy and business. This week, we take a long sheet of paper, a tiny pencil and get lost in the flat-pack furniture business",
+      "published": "Thu, 10 Dec 2026 17:02:21 +0000",
+      "link": "https://www.economist.com/podcasts/2026/12/10/a-trip-to-the-home-of-ikea"
     },
     {
-      "title": "Russia strikes Ukraine’s cities because of front-line failures",
-      "summary": "Pressure for Ukraine to respond in kind is growing",
-      "published": "Thu, 03 Dec 2026 15:03:33 +0000",
-      "link": "https://www.economist.com/europe/2026/12/03/russia-strikes-ukraines-cities-because-of-front-line-failures"
+      "title": "Essential India newsletter: What ails Indian aviation?",
+      "summary": "Leo Mirani, our Ashoka columnist, on why passenger numbers are dropping and ticket prices rising",
+      "published": "Thu, 10 Dec 2026 14:51:03 +0000",
+      "link": "https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation"
     },
     {
-      "title": "China’s local governments rely ever more on arbitrary fines",
-      "summary": "Beijing finds it hard to curb their predatory behaviour",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines"
+      "title": "AI has weakened the cryptography underpinning the digital economy",
+      "summary": "The race to find provably secure alternatives has intensified",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy"
     },
     {
-      "title": "Lessons for boards from Nvidia and Berkshire Hathaway",
-      "summary": "Structure, tenure and liability can all shore up independent-mindedness",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway"
+      "title": "Chinese officials are taking a swing at golf",
+      "summary": "The sport may be too bourgeois for the Communist Party",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf"
     },
     {
-      "title": "What Bill Gates expects from AI",
-      "summary": "An interview with Microsoft’s co-founder",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai"
+      "title": "China shelters its universities and their staff from outsiders",
+      "summary": "The costs of a paranoid policy are becoming more apparent",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders"
     },
     {
-      "title": "Marketers are rethinking advertising for the AI age",
-      "summary": "Silicon Valley is well-placed to cash in",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age"
+      "title": "The danger of giving your boss feedback",
+      "summary": "Lots of managers claim to welcome constructive criticism. Until they get it",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback"
     },
     {
-      "title": "The best TV series of 2026",
-      "summary": "The year’s top shows include some familiar titles—and some unexpected ones",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026"
+      "title": "The boss of Germany’s warship champion has big ambitions",
+      "summary": "Oliver Burkhard wants Europe’s shipyards to scale up—and consolidate",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions"
+    },
+    {
+      "title": "China may have found a new way to steal American AI",
+      "summary": "Providers of training data are under fire for their work with Chinese customers",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai"
+    },
+    {
+      "title": "Michael Caine rose from poor boy to star",
+      "summary": "Onr of the world’s best-loved actors died on December 1st, aged 93",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star"
+    },
+    {
+      "title": "The best films of 2026, as picked by The Economist",
+      "summary": "Sheep and soldiers, chefs and CIA agents starred in the best movies of the year",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist"
     },
     {
       "title": "Economic data, commodities and markets",
       "summary": "",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/economic-and-financial-indicators/2026/12/03/economic-data-commodities-and-markets"
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/economic-and-financial-indicators/2026/12/10/economic-data-commodities-and-markets"
     },
     {
-      "title": "The contradictions of Mario Vargas Llosa",
-      "summary": "A new biography is revealing about the novelist’s life and work, but wrongheaded about his politics",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/culture/2026/12/03/the-contradictions-of-mario-vargas-llosa"
+      "title": "Why J.R.R. Tolkien never goes out of date",
+      "summary": "So long as power corrupts, evil rings will seem relevant",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"
     },
     {
-      "title": "A father of international relations is as relevant today as ever",
-      "summary": "A new book looking at Hans Morgenthau’s life and legacy is timely",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever"
+      "title": "Where can you find the world’s most underrated museum?",
+      "summary": "One of the largest collections of Van Goghs is tucked in a forest. It’s worth the trek",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum"
     },
     {
-      "title": "Should you consider checking yourself into tech rehab?",
-      "summary": "Centres to treat online addictions are becoming more popular. Here is what really happens on the inside",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/culture/2026/12/03/should-you-consider-checking-yourself-into-tech-rehab"
+      "title": "Space: The final frontier of war",
+      "summary": "Countries are taking up arms in space",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war"
     },
     {
-      "title": "The evacuation of a tiny atoll worries China hawks",
-      "summary": "China has long had its eye on an old wartime airfield in Kiribati",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/asia/2026/12/03/the-evacuation-of-a-tiny-atoll-worries-china-hawks"
+      "title": "The Nvidia scandal might be good for South-East Asia",
+      "summary": "Manic data-centre construction was overwhelming regulators",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia"
     },
     {
-      "title": "Sweaty nights or mozzie bites?",
-      "summary": "Blackouts are making Venezuelans furious with the American-backed regime",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/the-americas/2026/12/03/sweaty-nights-or-mozzie-bites"
+      "title": "Can a deal with Donald Trump save Canada’s carmakers?",
+      "summary": "A big deadline looms",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/the-americas/2026/12/10/can-a-deal-with-donald-trump-save-canadas-carmakers"
     },
     {
-      "title": "A cock-up leaves Peruvians governed by complete unknowns",
-      "summary": "Should politicians be banned from serving second terms?",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/the-americas/2026/12/03/a-cock-up-leaves-peruvians-governed-by-complete-unknowns"
+      "title": "Brazil promises new cuts. Investors want a lot more",
+      "summary": "Members of congress will resist reforms that threaten their spending power",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/the-americas/2026/12/10/brazil-promises-new-cuts-investors-want-a-lot-more"
     },
     {
-      "title": "Why African wild dogs walk 4,000km",
-      "summary": "The threats facing this endangered species are multiplying",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/03/why-african-wild-dogs-walk-4000km"
+      "title": "How rural land markets challenge the power of chiefs",
+      "summary": "Africa’s patchwork land law is under pressure",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/how-rural-land-markets-challenge-the-power-of-chiefs"
     },
     {
-      "title": "Iran’s market in provocative art is booming",
-      "summary": "Gen Z dares to confront economic crisis and repression",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/03/irans-market-in-provocative-art-is-booming"
+      "title": "The bus barons who rule the streets of Lagos",
+      "summary": "The union that runs the city’s buses has outsize political influence",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/the-bus-barons-who-rule-the-streets-of-lagos"
     },
     {
-      "title": "Donald Trump has some fair points about the Smithsonian",
-      "summary": "But he would rather dictate history than debate it",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/united-states/2026/12/03/donald-trump-has-some-fair-points-about-the-smithsonian"
+      "title": "Is Qatar’s soft power going soft?",
+      "summary": "The Gulf’s busiest mediator finds itself short of cash, results and friends in Washington",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/is-qatars-soft-power-going-soft"
     },
     {
-      "title": "The other tech-smuggling scheme",
-      "summary": "A growing number of heists target cargoes of kit for data centres",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme"
+      "title": "Why does Congress need to “protect” college sports?",
+      "summary": "America faces worthier challenges than finding new ways to exploit young athletes",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/united-states/2026/12/10/why-does-congress-need-to-protect-college-sports"
     },
     {
-      "title": "An opportunity for Democrats to deliver on affordability",
-      "summary": "Housing offers the party a chance to work with Republicans",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/united-states/2026/12/03/an-opportunity-for-democrats-to-deliver-on-affordability"
-    },
-    {
-      "title": "Donald Trump’s China policy satisfies neither hawks nor doves",
-      "summary": "The president embraces Xi Jinping but is choking off his companies",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/united-states/2026/12/03/donald-trumps-china-policy-satisfies-neither-hawks-nor-doves"
-    },
-    {
-      "title": "Why EU-bashing nationalists need the EU more than ever",
-      "summary": "The paradox of Euro-populism",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/europe/2026/12/03/why-eu-bashing-nationalists-need-the-eu-more-than-ever"
-    },
-    {
-      "title": "Earn a degree in prison, and you can run for president of Turkey",
-      "summary": "Erdogan’s biggest rival gets around a rule used to disqualify him",
-      "published": "Thu, 03 Dec 2026 13:57:54 +0000",
-      "link": "https://www.economist.com/europe/2026/12/03/earn-a-degree-in-prison-and-you-can-run-for-president-of-turkey"
+      "title": "Hizbullah is refusing to give up its arms",
+      "summary": "Protests by its supporters are rocking Beirut",
+      "published": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/hizbullah-is-refusing-to-give-up-its-arms"
     }
   ]
 }
